@@ -1,0 +1,2 @@
+allow_id,required_label,required_pin,required_review_flag,status,reason,decided_at,decided_by,evidence_summary,notes
+one_pin_slot_rw_scissors_trace_cut,SLOT_R/W,SLOT.18,explicit_scissors_trace_cut_open,active,SLOT_R/W is intentionally open at a visible scissors Trace cut annotation.,2026-06-22,project_review,"the SLOT_R/W trace is literally cut by the scissors symbol, without a TC component.",The verifier must allow this as a one-pin schematic net only when the extracted net identity and explicit scissors-cut evidence match this row.

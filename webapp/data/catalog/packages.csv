@@ -1,0 +1,37 @@
+package_id,package_name,pin_count,mounting,notes
+1,SOIC-14,14,smd,
+2,SOIC-16,16,smd,
+3,SOIC-20W,20,smd,
+4,DIP-8,8,socketed,
+5,DIP-14,14,socketed,
+6,DIP-20,20,socketed,
+7,DIP-24,24,socketed,
+8,DIP-28,28,socketed,
+9,DIP-14-OSC,14,through_hole,
+10,PLCC-44,44,socketed,
+11,PLCC-68,68,smd,PLCC-68 SMD J-lead package.
+12,2-pin-passive,2,unknown,
+13,3-pin-discrete,3,unknown,
+14,2x10-header,20,through_hole,
+15,2x20-header,40,through_hole,
+16,header-unknown,\N,unknown,
+17,trace-cut-marker,2,unknown,Trace-cut marker package placeholder for two modeled endpoints. This is not a physical part; endpoints remain on one net unless a cut is explicitly reviewed.
+18,axial-leaded-ceramic-capacitor,2,through_hole,Axial-leaded ceramic capacitor package; exact body size and lead spacing to be confirmed per component.
+19,ceramic-disc-capacitor,2,through_hole,Generic 2-pin through-hole ceramic disc capacitor package; exact lead spacing to be confirmed per board/photo review.
+20,radial-electrolytic-capacitor,2,through_hole,"Generic 2-pin polarized radial through-hole electrolytic capacitor package; exact diameter, height, lead spacing, and polarity orientation to be confirmed per board/photo review."
+21,right-angle-through-hole-led,2,through_hole,"Generic relatively large 2-pin through-hole LED with 90-degree/right-angle leads; exact diameter, lens shape, lead spacing, polarity orientation, and manufacturer to be confirmed from board/photo review."
+22,axial-1-4w-metal-film-resistor,2,through_hole,Axial through-hole 1/4W metal film resistor package; exact body size and lead spacing to confirm.
+23,smd-chip-resistor-3.0x1.5mm,2,smd,"SMD chip resistor, approximately 3.0 x 1.5 mm; exact package code to confirm."
+24,10-pin-resistor-network,10,through_hole,10-pin resistor network package; exact physical style and pin orientation to confirm.
+25,DIP-8-OSC-4-lead,8,through_hole,DIP-8 oscillator footprint with four populated leads.
+26,2x10-short-male-pin-header,20,through_hole,2x10 male pin header with approximately 4 mm long pins. Confirm exact series before procurement.
+27,2x10-female-socket,20,through_hole,2x10 female socket/receptacle mating with the cache-board short male pin headers. Confirm exact series before procurement.
+28,2x20-male-pin-header,40,through_hole,2x20 male pin header with normal pin length. Confirm exact series before procurement.
+29,boxed-pin-header-unknown,\N,through_hole,"Shrouded/boxed pin header; exact pin count, keying, and series still need confirmation."
+30,10-pin-header,10,through_hole,10-pin board header for J2; exact physical connector series and orientation still need confirmation.
+31,2x20-shrouded-idc-header,40,through_hole,"2x20 shrouded/boxed IDC-style header, similar to a 40-pin IDE hard-drive connector; exact series and keying still need confirmation."
+32,2x20-vertical-male-header,40,through_hole,2x20 vertical male connector form factor.
+33,1x10-vertical-male-header,10,through_hole,1x10 vertical male connector form factor.
+34,2x10-vertical-male-header,20,through_hole,2x10 vertical male connector form factor.
+35,2x10-vertical-female-socket,20,through_hole,2x10 vertical female connector form factor.
+36,apple-ii-50-pin-peripheral-card-edge,50,through_hole,Apple II/IIgs 50-pin peripheral card-edge slot interface. Pinout labels recorded from https://web.archive.org/web/20221031051400/https://osites.tripod.com/peripheral.html on 2026-06-22.

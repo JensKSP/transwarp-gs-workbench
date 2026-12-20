@@ -1,0 +1,20 @@
+services:
+  twgs-workbench:
+    build:
+      context: .
+      dockerfile: webapp/Dockerfile
+    image: twgs-workbench:local
+    container_name: twgs-workbench
+    restart: unless-stopped
+    ports:
+      - "${TWGS_WEB_PORT:-127.0.0.1:8080}:8080"
+    environment:
+      TWGS_DB_PATH: /app/webapp/data/TWGS_Workbench.sqlite
+      TWGS_DB_READONLY: "1"
+      TWGS_PREWARM_CACHES: "${TWGS_PREWARM_CACHES:-1}"
+      TWGS_PORT: 8080
+      TWGS_REQUEST_TIMING: "1"
+      TWGS_QUIET: "1"
+      TWGS_MCP_ALLOW_ORIGINS: "${TWGS_MCP_ALLOW_ORIGINS:-}"
+      TWGS_PUBLIC_BASE_URL: "${TWGS_PUBLIC_BASE_URL:-}"
+      TWGS_PUBLIC_MCP_URL: "${TWGS_PUBLIC_MCP_URL:-}"

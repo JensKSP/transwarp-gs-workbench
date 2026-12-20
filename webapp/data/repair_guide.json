@@ -1,0 +1,420 @@
+{
+  "version": "2026-06-23",
+  "title": "Repair Guide",
+  "intro": "Symptom-first guidance for hobbyists using the TransWarp GS workbench as a repair reference. Treat each item as a starting point for inspection and measurement, not as a guaranteed diagnosis.",
+  "validation_states": [
+    {
+      "id": "validated",
+      "label": "Validated",
+      "description": "Supported by local workbench data and at least one source or project observation."
+    },
+    {
+      "id": "source_backed",
+      "label": "Source-backed",
+      "description": "Backed by a named external source, but not fully revalidated on this board model."
+    },
+    {
+      "id": "needs_board_validation",
+      "label": "Needs board validation",
+      "description": "Useful lead, but must be checked against schematic/workbench data or physical measurements before acting."
+    },
+    {
+      "id": "risky_rework",
+      "label": "Risky rework",
+      "description": "Can damage the board if done poorly; prefer measurement, documentation, and proper tools first."
+    },
+    {
+      "id": "configuration_only",
+      "label": "Configuration only",
+      "description": "Low-risk setting or usage check, not a hardware repair claim."
+    }
+  ],
+  "sources": [
+    {
+      "id": "rm_wiki",
+      "title": "ReActiveMicro TransWarp GS wiki",
+      "url": "https://wiki.reactivemicro.com/TransWarp_GS",
+      "source_type": "vendor/community wiki",
+      "provenance_status": "recorded-url",
+      "notes": "Used for GAL roles, upgrade context, boot/self-test error categories, CPU cable/contact/cleaning hints, and U60/U63 timing notes."
+    },
+    {
+      "id": "rm_upgrade_guide",
+      "title": "TransWarp GS GAL and Oscillator Upgrade Guide",
+      "url": "https://downloads.reactivemicro.com/Apple%20II%20Items/Hardware/TransWarp_GS/Upgrade%20Guide/TransWarp%20GS%20GAL%20and%20Oscillator%20Upgrade%20-%209-25-10.pdf",
+      "source_type": "ReActiveMicro PDF",
+      "provenance_status": "confirmed-url",
+      "notes": "Used for error/fail messages, cache/SRAM reseating guidance, AppleTalk/IRQ note, oscillator caveats, and stability-test context."
+    },
+    {
+      "id": "rm_filter_caps",
+      "title": "ReActiveMicro TransWarp GS 10uF filter capacitors",
+      "url": "https://www.reactivemicro.com/product/transwarp-gs-10uf-filter-capacitors/",
+      "source_type": "vendor product note",
+      "provenance_status": "recorded-url",
+      "notes": "Used only to support C35-C38 as 10uF filter-cap locations and to flag replacement as careful rework."
+    },
+    {
+      "id": "rm_cpu_cable",
+      "title": "ReActiveMicro TransWarp GS CPU Cable",
+      "url": "https://www.reactivemicro.com/product/transwarp-gs-cpu-cable/",
+      "source_type": "vendor product note",
+      "provenance_status": "recorded-url",
+      "notes": "Used to support that the TransWarp GS CPU cable is special and not a straight-through cable."
+    },
+    {
+      "id": "rm_cache_card",
+      "title": "ReActiveMicro TransWarp GS High Speed 32k Cache Card v7.0",
+      "url": "https://www.reactivemicro.com/product/transwarp-gs-high-speed-32k-cache-card-v7-0/",
+      "source_type": "vendor product note",
+      "provenance_status": "recorded-url",
+      "notes": "Used for cache-board/firmware/PSU stability context. Its TC3/TC4 trace-cut wording is not promoted because the local schematic model and ReActiveMicro upgrade guide/wiki point to TC4/TC5 for the main-board cache-size bow ties."
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "no_boot_black_screen",
+      "title": "No boot or black screen",
+      "summary": "Start with installation, CPU cable, power, reset/clock, and broad bus activity before replacing ICs.",
+      "validation": "source_backed",
+      "source_ids": ["rm_wiki", "rm_cpu_cable"],
+      "first_steps": [
+        "Verify the IIgs still boots without the TransWarp GS installed.",
+        "Inspect and reseat the CPU cable at the IIgs CPU socket and at the TransWarp GS header.",
+        "Confirm the cable is a TransWarp GS cable, not a straight-through or ZIP GSX cable.",
+        "Inspect for bent pins, oxidized contacts, socket damage, flux residue, and board flex sensitivity.",
+        "Use the workbench to locate reset, clock, CPU, and host-bus related components before probing."
+      ],
+      "subsystem_ids": [
+        "cpu_cable_host_interface",
+        "power_filtering",
+        "clock_timing",
+        "gal_control_logic"
+      ],
+      "component_refs": ["J1", "J5", "U15", "U34", "U60", "U63"],
+      "cautions": [
+        "Do not shotgun-replace logic ICs before confirming power, reset, cable orientation, and basic bus activity.",
+        "Avoid flexing the board while powered except as a controlled diagnostic observation."
+      ]
+    },
+    {
+      "id": "intermittent_boot_or_crash",
+      "title": "Intermittent boot, lockups, or crashes",
+      "summary": "Treat intermittent behavior as contact, power, heat, cache, or timing until proven otherwise.",
+      "validation": "source_backed",
+      "source_ids": ["rm_wiki", "rm_upgrade_guide", "rm_filter_caps"],
+      "first_steps": [
+        "Clean and inspect sockets, cable contacts, cache-board headers, and SRAM/ROM pins.",
+        "Check C35-C38 visually and electrically where appropriate; document polarity before replacement.",
+        "Try cooling the GAL/cache area as a diagnostic aid if instability appears heat-related.",
+        "If the problem is speed-related, test at the most conservative known-good configuration first."
+      ],
+      "subsystem_ids": ["power_filtering", "cache_board", "gal_control_logic", "clock_timing"],
+      "component_refs": [
+        "C35",
+        "C36",
+        "C37",
+        "C38",
+        "U28",
+        "U29",
+        "U38",
+        "U39",
+        "U41",
+        "U42",
+        "U43",
+        "U44",
+        "U60",
+        "U63"
+      ],
+      "cautions": [
+        "Capacitor replacement and SMD timing-part replacement are rework tasks; lift pads and heat damage are real risks.",
+        "Cooling that improves behavior is a clue, not proof of the exact failing part."
+      ]
+    },
+    {
+      "id": "cache_or_self_test_errors",
+      "title": "Cache or self-test errors",
+      "summary": "Focus on cache-board seating, SRAM/ROM pins, cache connectors, firmware/cache size, and timing parts.",
+      "validation": "source_backed",
+      "source_ids": ["rm_upgrade_guide", "rm_cache_card"],
+      "first_steps": [
+        "Reseat the cache board and socketed cache SRAM/ROM devices if present.",
+        "Clean cache-board header pins and SRAM/ROM pins carefully.",
+        "Check that the ROM image and cache-board size match the installed hardware.",
+        "For main-board cache-size bow ties, the workbench schematic model supports TC4/TC5 as the pair associated with AL14/AL13 cache addressing; it does not support TC3 as that pair.",
+        "Use Photos and Schematic to follow J3/J4/J6 to H1/H2/H3 and the ROM/SRAM devices.",
+        "For high-speed or upgraded cards, treat U60/U63 and GAL speed grades as timing leads, not automatic replacement orders."
+      ],
+      "subsystem_ids": ["cache_board", "rom_path", "clock_timing"],
+      "component_refs": [
+        "J3",
+        "J4",
+        "J6",
+        "H1",
+        "H2",
+        "H3",
+        "ROM",
+        "DATA",
+        "TAG1",
+        "TAG2",
+        "TC4",
+        "TC5",
+        "U60",
+        "U63"
+      ],
+      "cautions": [
+        "For 32k cache, prefer the TC4/TC5 wording from the upgrade guide/wiki over the product-page TC3/TC4 wording; still confirm the exact physical labels and board revision before cutting or bridging.",
+        "Do not scrape contacts aggressively; preserve plating and document before/after state."
+      ]
+    },
+    {
+      "id": "gal_or_rom_suspicion",
+      "title": "GAL or ROM suspicion",
+      "summary": "Use the workbench to identify the role of each GAL, verify the programmed files, and trace affected nets before replacing devices.",
+      "validation": "validated",
+      "source_ids": ["rm_wiki", "rm_upgrade_guide"],
+      "first_steps": [
+        "Identify which GAL role matches the symptom before swapping or programming parts.",
+        "Use the component downloads on each GAL component page to get the matching local ABLE/JEDEC references.",
+        "Verify ROM image and cache-board type before assuming a ROM fault.",
+        "Trace GAL inputs/outputs in Schematic and Graph to avoid confusing control symptoms with data-bus symptoms."
+      ],
+      "subsystem_ids": ["gal_control_logic", "rom_path", "cache_board"],
+      "component_refs": ["U28", "U29", "U38", "U39", "U41", "U42", "U43", "U44", "ROM"],
+      "cautions": [
+        "Blank GALs must be programmed with the correct TransWarp GS image before use.",
+        "GAL speed-grade claims from sellers can be unreliable; source parts carefully."
+      ]
+    },
+    {
+      "id": "overclock_or_upgrade_instability",
+      "title": "Upgrade or overclock instability",
+      "summary": "Return to a conservative configuration, then check PSU, cooling, GAL speed/revision, cache board, oscillator, and U60/U63 timing notes.",
+      "validation": "source_backed",
+      "source_ids": ["rm_wiki", "rm_upgrade_guide", "rm_cache_card"],
+      "first_steps": [
+        "Test at stock or known-conservative speed before chasing high-speed failures.",
+        "Confirm oscillator frequency and calculate CPU speed as oscillator divided by four.",
+        "Use active cooling as a diagnostic step when running high-speed configurations.",
+        "Check cache-board firmware and SRAM speed requirements before blaming main-board logic.",
+        "Treat U60/U63 replacement as advanced rework after measurements or repeated source-backed symptoms."
+      ],
+      "subsystem_ids": ["clock_timing", "cache_board", "gal_control_logic", "power_filtering"],
+      "component_refs": [
+        "U34",
+        "U60",
+        "U63",
+        "U28",
+        "U29",
+        "U38",
+        "U39",
+        "U41",
+        "U42",
+        "U43",
+        "U44",
+        "ROM",
+        "DATA",
+        "TAG1",
+        "TAG2"
+      ],
+      "cautions": [
+        "Do not use speed-upgrade advice as a repair shortcut for a stock-speed no-boot card.",
+        "High-speed stability claims vary by board, PSU, CPU, cache board, GALs, and cooling."
+      ]
+    },
+    {
+      "id": "physical_damage_or_rework",
+      "title": "Visible damage, corrosion, or prior rework",
+      "summary": "Document first, then inspect continuity and nearby nets before cleaning, bridging, or replacing parts.",
+      "validation": "validated",
+      "source_ids": ["rm_wiki", "rm_filter_caps"],
+      "first_steps": [
+        "Photograph both sides before cleaning or rework.",
+        "Use Photos to identify nearby components and Schematic to identify affected nets.",
+        "Check continuity across suspicious scratches, lifted pads, and trace cuts before modifying them.",
+        "For electrolytic/filter-cap areas, inspect for leakage, wrong polarity, heat damage, and damaged vias."
+      ],
+      "subsystem_ids": ["power_filtering", "cpu_cable_host_interface", "cache_board"],
+      "component_refs": ["C35", "C36", "C37", "C38", "TC1", "TC3", "TC4", "TC5"],
+      "cautions": [
+        "Do not bridge a trace cut unless it has been positively identified as unintended damage.",
+        "When a source mentions a cut/jumper modification, validate it against this exact board revision."
+      ]
+    }
+  ],
+  "subsystems": [
+    {
+      "id": "power_filtering",
+      "title": "Power and filter capacitors",
+      "purpose": "Keep local supply rails stable enough for fast GAL, SRAM, CPU, and timing logic.",
+      "validation": "validated",
+      "source_ids": ["rm_filter_caps", "rm_upgrade_guide"],
+      "component_refs": ["C35", "C36", "C37", "C38"],
+      "net_names": ["+5V", "GND"],
+      "checks": [
+        "Inspect C35-C38 for leakage, damaged leads, wrong polarity, or poor solder joints.",
+        "Check +5V-to-GND resistance before power after capacitor work.",
+        "Measure +5V under load at convenient IC Vcc/GND pins or filter capacitor points.",
+        "After replacement, re-check polarity and photograph the result."
+      ],
+      "cautions": ["Capacitor replacement is useful maintenance but can damage pads if rushed."]
+    },
+    {
+      "id": "cpu_cable_host_interface",
+      "title": "CPU cable and host interface",
+      "purpose": "Connect the IIgs CPU socket side to the TransWarp GS card and host bus signals.",
+      "validation": "source_backed",
+      "source_ids": ["rm_wiki", "rm_cpu_cable"],
+      "component_refs": ["J1", "J5", "U15"],
+      "net_names": ["GS_RESET", "GS_IRQ", "GS_NMI", "GS_ABORT", "GS_PH2", "GS_RW"],
+      "checks": [
+        "Confirm the IIgs works without the accelerator installed.",
+        "Inspect CPU cable orientation, bent pins, oxidation, socket fit, and strain.",
+        "Do not substitute a ZIP GSX or straight-through cable.",
+        "Use component and pin pages to map CPU/J5 signals before continuity checks."
+      ],
+      "cautions": ["Wrong cable or wrong orientation can damage hardware."]
+    },
+    {
+      "id": "cache_board",
+      "title": "Cache board, SRAM, and headers",
+      "purpose": "Provide cache data/tag storage and cache-board ROM data paths through J3/J4/J6 and H1/H2/H3.",
+      "validation": "validated",
+      "source_ids": ["rm_upgrade_guide", "rm_cache_card"],
+      "component_refs": [
+        "J3",
+        "J4",
+        "J6",
+        "H1",
+        "H2",
+        "H3",
+        "DATA",
+        "TAG1",
+        "TAG2",
+        "ROM",
+        "TC4",
+        "TC5"
+      ],
+      "net_names": [
+        "ROM_D0",
+        "ROM_D1",
+        "ROM_D2",
+        "ROM_D3",
+        "ROM_D4",
+        "ROM_D5",
+        "ROM_D6",
+        "ROM_D7",
+        "AL13",
+        "AL14"
+      ],
+      "checks": [
+        "Reseat cache board and socketed SRAM/ROM devices where applicable.",
+        "Inspect and clean connector pins conservatively.",
+        "Verify cache-board ROM version matches the installed cache configuration.",
+        "For 8k/32k cache-size configuration, treat TC4/TC5 as the main-board bow-tie pair supported by the schematic; TC3 belongs to a different local circuit in the current model.",
+        "Use Photos to move between main-board connectors and cache-board mates."
+      ],
+      "cautions": [
+        "Trace-cut/cache-size modifications require board-specific validation before action."
+      ]
+    },
+    {
+      "id": "rom_path",
+      "title": "ROM path",
+      "purpose": "Move ROM data between the cache-board ROM and main-board logic during boot and control decisions.",
+      "validation": "validated",
+      "source_ids": ["rm_upgrade_guide"],
+      "component_refs": ["ROM", "J4", "H2", "U59"],
+      "net_names": ["ROM_D0", "ROM_D1", "ROM_D2", "ROM_D3", "ROM_D4", "ROM_D5", "ROM_D6", "ROM_D7"],
+      "checks": [
+        "Confirm ROM image and cache-board type before replacing parts.",
+        "Compare suspicious ROM data lines with neighboring ROM_D lines under the same setup.",
+        "Check connector/contact issues before assuming the ROM device is bad.",
+        "Use Schematic net tracing to identify transceivers and loads on each ROM_D line."
+      ],
+      "cautions": ["Single-pin activity does not prove correct timing or absence of contention."]
+    },
+    {
+      "id": "gal_control_logic",
+      "title": "GAL control logic",
+      "purpose": "Decode timing, ROM/RAM/cache selection, slowdown, slot/DMA, NMI, and other control behavior.",
+      "validation": "validated",
+      "source_ids": ["rm_wiki", "rm_upgrade_guide"],
+      "component_refs": ["U28", "U29", "U38", "U39", "U41", "U42", "U43", "U44"],
+      "net_names": [],
+      "checks": [
+        "Use the GAL role list to choose the relevant GAL before probing.",
+        "Use component downloads to verify the matching local ABLE/JEDEC source reference.",
+        "Confirm input conditions and output nets before declaring a GAL defective.",
+        "For high-speed issues, consider speed grade and heat only after basic configuration checks."
+      ],
+      "cautions": [
+        "Programmed GAL identity matters; blank or wrong GALs are not interchangeable repairs."
+      ]
+    },
+    {
+      "id": "clock_timing",
+      "title": "Clock and timing",
+      "purpose": "Generate and distribute the fast CPU/cache timing that makes the accelerator work.",
+      "validation": "source_backed",
+      "source_ids": ["rm_wiki", "rm_upgrade_guide"],
+      "component_refs": ["U34", "U60", "U63", "U29"],
+      "net_names": ["GS_PH2_EARLY", "CPU_PH2", "/CPU_PH2"],
+      "checks": [
+        "Confirm oscillator frequency and divide-by-four speed expectation.",
+        "Check clock presence and plausibility before replacing timing ICs.",
+        "For upgrade instability, compare U60/U63 notes with actual observed symptoms.",
+        "Use short probe ground leads for high-speed clock measurements."
+      ],
+      "cautions": [
+        "U60/U63 replacement is advanced SMD rework; use measurements and proper tools first."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Net",
+      "definition": "One electrical node: all pins and wires that should be connected together."
+    },
+    {
+      "term": "Bus",
+      "definition": "A group of related nets, usually numbered signals such as D0-D7, A0-A15, or ROM_D0-ROM_D7."
+    },
+    {
+      "term": "Active-low",
+      "definition": "A signal whose asserted/true state is low voltage. The workbench preserves marks such as slash or tilde rather than merging them with non-inverted names."
+    },
+    {
+      "term": "GAL",
+      "definition": "Programmable logic device. On the TransWarp GS the GALs implement clock/control/decode behavior and must contain the correct programmed image."
+    },
+    {
+      "term": "Transceiver",
+      "definition": "A bidirectional bus buffer. Its direction and output-enable timing can matter as much as the data pins."
+    },
+    {
+      "term": "Latch",
+      "definition": "A logic device that captures and holds signals when clocked or enabled."
+    },
+    {
+      "term": "No-connect",
+      "definition": "A pin intentionally left unconnected. Do not bridge it unless a later project observation explicitly retracts that classification."
+    },
+    {
+      "term": "Pin 1",
+      "definition": "The orientation reference for a component package. Always confirm Pin 1 before probing, replacing, or installing ICs."
+    },
+    {
+      "term": "Trace cut",
+      "definition": "A deliberate or accidental break in copper. The workbench treats trace cuts as board-specific evidence, not generic repair advice."
+    }
+  ],
+  "known_validation_traps": [
+    {
+      "title": "32k cache trace-cut pair: TC4/TC5 vs TC3/TC4",
+      "description": "The workbench schematic extraction supports TC4/TC5 as the main-board cache-size bow-tie pair: they sit in the AL14/AL13 area around U56, U55, and R5. TC3 is modeled in a separate C15/C17/R4/U24 local circuit, so the product-page TC3/TC4 wording is not promoted. This resolves the source conflict in favor of TC4/TC5, but the physical board labels and revision still need confirmation before any copper is cut or bridged.",
+      "source_ids": ["rm_upgrade_guide", "rm_cache_card"],
+      "validation": "validated"
+    }
+  ]
+}

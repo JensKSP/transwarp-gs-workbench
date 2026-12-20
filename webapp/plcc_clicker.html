@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow,noarchive,noimageindex,nosnippet" />
+    <title>TWGS PLCC Edge Clicker</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f5f7f4;
+        --panel: #ffffff;
+        --text: #1d2830;
+        --muted: #63727b;
+        --line: #d7ded8;
+        --accent: #0d6470;
+        --ok: #23764d;
+        --warn: #9a5a00;
+        --active: #f0b429;
+        --pin1: #e4493f;
+        --reference: #146a9f;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          14px/1.45 system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        display: grid;
+        gap: 10px;
+        padding: 12px 16px;
+        border-bottom: 1px solid var(--line);
+        background: var(--panel);
+      }
+      h1 {
+        margin: 0;
+        color: var(--accent);
+        font-size: 18px;
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(320px, 420px) minmax(0, 1fr);
+        gap: 12px;
+        padding: 12px;
+      }
+      button,
+      input {
+        font: inherit;
+      }
+      button {
+        min-height: 32px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--panel);
+        color: var(--text);
+        cursor: pointer;
+      }
+      button:hover,
+      button:focus-visible,
+      input:focus-visible {
+        border-color: #97b6aa;
+        outline: none;
+      }
+      .photo-links,
+      .toolbar,
+      .actions,
+      .point-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        align-items: center;
+      }
+      .photo-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 30px;
+        padding: 0 10px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: #fbfbfa;
+        color: var(--accent);
+        font-weight: 750;
+        text-decoration: none;
+      }
+      .photo-link.active {
+        background: #e8f1ed;
+        border-color: #bad3c8;
+      }
+      .panel {
+        display: grid;
+        gap: 10px;
+        align-content: start;
+        min-width: 0;
+        border: 1px solid var(--line);
+        background: var(--panel);
+        padding: 12px;
+      }
+      .panel h2,
+      .panel h3,
+      .panel p {
+        margin: 0;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .progress {
+        display: grid;
+        gap: 5px;
+      }
+      .progress-bar {
+        height: 8px;
+        border-radius: 999px;
+        background: #e7ece8;
+        overflow: hidden;
+      }
+      .progress-bar span {
+        display: block;
+        width: var(--progress, 0%);
+        height: 100%;
+        background: var(--ok);
+      }
+      .current {
+        display: grid;
+        gap: 8px;
+      }
+      .current strong {
+        color: var(--accent);
+      }
+      .point-grid button {
+        flex: 1 1 130px;
+        padding: 5px 8px;
+        text-align: left;
+      }
+      .point-grid button.active {
+        border-color: #997019;
+        background: #fff8e4;
+        font-weight: 800;
+      }
+      .point-grid button.done {
+        border-color: #b8d6c7;
+        background: #edf8f1;
+      }
+      .queue {
+        display: grid;
+        gap: 5px;
+        max-height: calc(100vh - 430px);
+        overflow: auto;
+      }
+      .queue button {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 8px;
+        width: 100%;
+        min-height: 42px;
+        padding: 7px 9px;
+        text-align: left;
+      }
+      .queue button.active {
+        border-color: #82a998;
+        background: #edf7f1;
+      }
+      .queue-label {
+        font-weight: 800;
+        overflow-wrap: anywhere;
+      }
+      .queue-target {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .badge {
+        align-self: start;
+        padding: 1px 7px;
+        border-radius: 999px;
+        background: #f4f7f5;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 800;
+      }
+      .badge.done {
+        background: #eaf7ef;
+        color: var(--ok);
+      }
+      .empty {
+        padding: 12px;
+        border: 1px dashed var(--line);
+        color: var(--muted);
+        background: #fbfbfa;
+      }
+      .status {
+        min-height: 18px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .status.warn {
+        color: var(--warn);
+        font-weight: 800;
+      }
+      .status.ok {
+        color: var(--ok);
+        font-weight: 800;
+      }
+      .photo-scroll {
+        width: 100%;
+        max-height: calc(100vh - 180px);
+        overflow: auto;
+        border: 1px solid var(--line);
+        background: #252b2e;
+      }
+      .photo-stage {
+        position: relative;
+        display: inline-block;
+        min-width: 420px;
+        cursor: crosshair;
+      }
+      .photo-stage img {
+        display: block;
+        width: 100%;
+        height: auto;
+        user-select: none;
+        -webkit-user-drag: none;
+      }
+      .marker,
+      .box {
+        position: absolute;
+        pointer-events: none;
+      }
+      .marker {
+        width: 14px;
+        height: 14px;
+        border: 2px solid #fff;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.35);
+      }
+      .marker.saved {
+        background: var(--ok);
+      }
+      .marker.active {
+        width: 22px;
+        height: 22px;
+        background: var(--active);
+      }
+      .marker.estimate {
+        width: 16px;
+        height: 16px;
+        border-color: rgba(255, 255, 255, 0.85);
+        background: rgba(255, 255, 255, 0.3);
+      }
+      .marker.pin1 {
+        background: var(--pin1);
+      }
+      .marker.reference {
+        background: var(--reference);
+      }
+      .marker.pin {
+        width: 8px;
+        height: 8px;
+        border-width: 1px;
+        background: #673ab7;
+        box-shadow:
+          0 0 0 1px rgba(255, 255, 255, 0.92),
+          0 1px 3px rgba(30, 41, 48, 0.3);
+        z-index: 2;
+      }
+      .marker.pin .pin-number {
+        position: absolute;
+        left: 7px;
+        top: -8px;
+        padding: 1px 3px;
+        border-radius: 3px;
+        background: rgba(255, 255, 255, 0.88);
+        color: #2e1a66;
+        font-size: 10px;
+        font-weight: 900;
+        line-height: 1;
+        white-space: nowrap;
+      }
+      .marker-label {
+        position: absolute;
+        left: 30px;
+        top: -26px;
+        padding: 1px 5px;
+        border-radius: 4px;
+        background: rgba(255, 255, 255, 0.92);
+        color: var(--text);
+        font-size: 11px;
+        font-weight: 850;
+        white-space: nowrap;
+      }
+      .marker-label::before {
+        position: absolute;
+        right: 100%;
+        bottom: 3px;
+        width: 18px;
+        height: 1px;
+        background: rgba(255, 255, 255, 0.82);
+        box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18);
+        content: "";
+      }
+      .box {
+        border: 2px solid rgba(20, 106, 159, 0.75);
+        background: rgba(20, 106, 159, 0.035);
+      }
+      .box.body {
+        border-color: rgba(228, 73, 63, 0.55);
+        background: rgba(228, 73, 63, 0.025);
+      }
+      .box.ring {
+        border-color: rgba(20, 106, 159, 0.8);
+      }
+      @media (max-width: 940px) {
+        main {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .queue {
+          max-height: 280px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>PLCC Edge Clicker</h1>
+      <nav id="photoLinks" class="photo-links" aria-label="Photos"></nav>
+    </header>
+    <main>
+      <aside class="panel">
+        <div class="progress">
+          <h2 id="photoTitle">Photo</h2>
+          <p id="progressText" class="meta"></p>
+          <div class="progress-bar"><span id="progressBar"></span></div>
+        </div>
+        <section class="current" id="currentPanel"></section>
+        <div id="pointGrid" class="point-grid"></div>
+        <div class="actions">
+          <button id="previousButton" type="button">Previous</button>
+          <button id="nextButton" type="button">Next</button>
+          <button id="nextOpenButton" type="button">Next Open</button>
+        </div>
+        <div class="actions">
+          <button id="copyButton" type="button">Copy JSON</button>
+          <button id="downloadButton" type="button">Download JSON</button>
+        </div>
+        <p id="status" class="status"></p>
+        <div id="queue" class="queue"></div>
+      </aside>
+      <section class="panel">
+        <div class="toolbar">
+          <label for="zoomRange">Zoom</label>
+          <input id="zoomRange" type="range" min="0.15" max="3" step="0.05" value="0.35" />
+          <button id="fitButton" type="button">Fit</button>
+        </div>
+        <div id="photoScroll" class="photo-scroll">
+          <div id="photoStage" class="photo-stage">
+            <img id="photoImage" alt="" />
+          </div>
+        </div>
+      </section>
+    </main>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const state = {
+        photoId: Number(params.get("photo_id") || 1),
+        payload: null,
+        activeIndex: 0,
+        activePointKey: "",
+        zoom: Number(localStorage.getItem("twgs.plccClicker.zoom") || "0.35"),
+      };
+      const els = {
+        photoLinks: document.getElementById("photoLinks"),
+        photoTitle: document.getElementById("photoTitle"),
+        progressText: document.getElementById("progressText"),
+        progressBar: document.getElementById("progressBar"),
+        currentPanel: document.getElementById("currentPanel"),
+        pointGrid: document.getElementById("pointGrid"),
+        queue: document.getElementById("queue"),
+        status: document.getElementById("status"),
+        scroll: document.getElementById("photoScroll"),
+        stage: document.getElementById("photoStage"),
+        image: document.getElementById("photoImage"),
+        zoom: document.getElementById("zoomRange"),
+      };
+      function text(value) {
+        return String(value ?? "");
+      }
+      function escapeHtml(value) {
+        return text(value).replace(
+          /[&<>"']/g,
+          (char) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[char]
+        );
+      }
+      async function getJson(path) {
+        const response = await fetch(path, { cache: "no-store" });
+        if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
+        return response.json();
+      }
+      async function postJson(path, payload) {
+        const response = await fetch(path, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok)
+          throw new Error(data.error || `${response.status} ${response.statusText}`);
+        return data;
+      }
+      function photoAssetUrl(photo) {
+        const path = text(photo?.local_path);
+        if (path.startsWith("webapp/assets/"))
+          return `/assets/${path.slice("webapp/assets/".length)}`;
+        if (path.startsWith("assets/")) return `/${path}`;
+        return path;
+      }
+      function currentItems() {
+        return Array.isArray(state.payload?.items) ? state.payload.items : [];
+      }
+      function activeItem() {
+        return currentItems()[state.activeIndex] || null;
+      }
+      function pointDefinitions() {
+        return Array.isArray(state.payload?.point_definitions)
+          ? state.payload.point_definitions
+          : [];
+      }
+      function pointsForItem(item = activeItem()) {
+        return Array.isArray(item?.points) ? item.points : [];
+      }
+      function activePoint(item = activeItem()) {
+        return (
+          pointsForItem(item).find((point) => point.key === state.activePointKey) ||
+          pointsForItem(item)[0] ||
+          null
+        );
+      }
+      function pointDone(point) {
+        return Boolean(point?.click);
+      }
+      function itemDoneCount(item) {
+        return pointsForItem(item).filter(pointDone).length;
+      }
+      function allSavedClicks() {
+        return currentItems().flatMap((item) =>
+          pointsForItem(item)
+            .map((point) => point.click)
+            .filter(Boolean)
+        );
+      }
+      function setStatus(message, tone = "") {
+        els.status.textContent = message;
+        els.status.className = `status ${tone}`.trim();
+      }
+      function normalizedStyle(x, y) {
+        return `left:${Number(x) * 100}%;top:${Number(y) * 100}%`;
+      }
+      function boxStyle(box) {
+        if (!box) return "";
+        const x1 = Number(box.x1);
+        const y1 = Number(box.y1);
+        const x2 = Number(box.x2);
+        const y2 = Number(box.y2);
+        if (![x1, y1, x2, y2].every(Number.isFinite)) return "";
+        return `left:${Math.min(x1, x2) * 100}%;top:${Math.min(y1, y2) * 100}%;width:${Math.abs(x2 - x1) * 100}%;height:${Math.abs(y2 - y1) * 100}%`;
+      }
+      function pointInsideBox(box, x, y) {
+        if (!box) return false;
+        const x1 = Number(box.x1);
+        const y1 = Number(box.y1);
+        const x2 = Number(box.x2);
+        const y2 = Number(box.y2);
+        if (![x1, y1, x2, y2].every(Number.isFinite)) return false;
+        return (
+          x >= Math.min(x1, x2) &&
+          x <= Math.max(x1, x2) &&
+          y >= Math.min(y1, y2) &&
+          y <= Math.max(y1, y2)
+        );
+      }
+      function applyZoom() {
+        els.zoom.value = String(state.zoom);
+        localStorage.setItem("twgs.plccClicker.zoom", String(state.zoom));
+        const naturalWidth =
+          els.image.naturalWidth || Number(state.payload?.photo?.width_px) || 1600;
+        els.stage.style.width = `${Math.max(420, naturalWidth * state.zoom)}px`;
+      }
+      function fitPhoto() {
+        const naturalWidth =
+          els.image.naturalWidth || Number(state.payload?.photo?.width_px) || 1600;
+        const available = Math.max(420, els.scroll.clientWidth - 24);
+        state.zoom = Math.max(0.15, Math.min(3, available / naturalWidth));
+        applyZoom();
+      }
+      function renderPhotoLinks() {
+        const photos = Array.isArray(state.payload?.photos) ? state.payload.photos : [];
+        els.photoLinks.innerHTML = photos
+          .map((photo) => {
+            const active = Number(photo.photo_id) === Number(state.payload?.photo?.photo_id);
+            return `<a class="photo-link ${active ? "active" : ""}" href="/plcc-clicker?photo_id=${encodeURIComponent(photo.photo_id)}">${escapeHtml(photo.view_name)}</a>`;
+          })
+          .join("");
+      }
+      function renderProgress() {
+        const items = currentItems();
+        const total = items.reduce((sum, item) => sum + pointsForItem(item).length, 0);
+        const done = items.reduce((sum, item) => sum + itemDoneCount(item), 0);
+        const percent = total ? Math.round((done / total) * 100) : 0;
+        els.photoTitle.textContent = state.payload?.photo?.view_name || "Photo";
+        els.progressText.textContent = `${done} / ${total} PLCC edge anchors clicked`;
+        els.progressBar.style.setProperty("--progress", `${percent}%`);
+      }
+      function renderQueue() {
+        const items = currentItems();
+        if (!items.length) {
+          els.queue.innerHTML =
+            '<div class="empty">No PLCC calibration targets for this photo.</div>';
+          return;
+        }
+        els.queue.innerHTML = items
+          .map((item, index) => {
+            const done = itemDoneCount(item);
+            const total = pointsForItem(item).length;
+            const active = index === state.activeIndex;
+            const complete = total > 0 && done === total;
+            const detail = [item.footprint_view, item.package_footprint, `${item.pin_count} pins`]
+              .filter(Boolean)
+              .join(" | ");
+            return `
+          <button type="button" class="${active ? "active" : ""}" data-index="${index}">
+            <span>
+              <span class="queue-label">${escapeHtml(item.refdes)}</span>
+              <span class="queue-target">${escapeHtml(detail)}</span>
+            </span>
+            <span class="badge ${complete ? "done" : ""}">${done}/${total}</span>
+          </button>
+        `;
+          })
+          .join("");
+      }
+      function renderCurrent() {
+        const item = activeItem();
+        const point = activePoint(item);
+        if (!item || !point) {
+          els.currentPanel.innerHTML = '<div class="empty">No active PLCC target.</div>';
+          els.pointGrid.innerHTML = "";
+          return;
+        }
+        const saved = point.click
+          ? `Saved at ${Number(point.click.x).toFixed(6)}, ${Number(point.click.y).toFixed(6)}`
+          : "Open";
+        const shape = text(item.pad_geometry?.photo_pin_shape);
+        els.currentPanel.innerHTML = `
+        <h3><strong>${escapeHtml(item.refdes)}</strong> ${escapeHtml(point.label)}</h3>
+        <p class="meta">${escapeHtml([item.package_footprint, item.footprint_view, shape].filter(Boolean).join(" | "))}</p>
+        <p>Pin 1: ${formatPoint(item.pin1)} | Reference: ${escapeHtml(text(item.reference_pin?.pin_number))} ${formatPoint(item.reference_pin)}</p>
+        <p class="meta">${escapeHtml(saved)}</p>
+      `;
+        els.pointGrid.innerHTML = pointsForItem(item)
+          .map((candidate) => {
+            const active = candidate.key === point.key;
+            const done = pointDone(candidate);
+            return `<button type="button" class="${active ? "active" : ""} ${done ? "done" : ""}" data-point-key="${escapeHtml(candidate.key)}">${escapeHtml(candidate.label)}</button>`;
+          })
+          .join("");
+      }
+      function formatPoint(point) {
+        if (!point || !Number.isFinite(Number(point.x)) || !Number.isFinite(Number(point.y)))
+          return "";
+        return `${Number(point.x).toFixed(6)}, ${Number(point.y).toFixed(6)}`;
+      }
+      function marker(kind, x, y, label = "") {
+        if (!Number.isFinite(Number(x)) || !Number.isFinite(Number(y))) return "";
+        return `<span class="marker ${kind}" style="${normalizedStyle(x, y)}">${label ? `<span class="marker-label">${escapeHtml(label)}</span>` : ""}</span>`;
+      }
+      function pinMarker(pin) {
+        if (!Number.isFinite(Number(pin?.x)) || !Number.isFinite(Number(pin?.y))) return "";
+        return `<span class="marker pin" style="${normalizedStyle(pin.x, pin.y)}" title="${escapeHtml(`${pin.refdes}.${pin.pin_number}`)}"><span class="pin-number">${escapeHtml(pin.pin_number)}</span></span>`;
+      }
+      function renderMarkers() {
+        const item = activeItem();
+        els.stage.querySelectorAll(".marker, .box").forEach((node) => node.remove());
+        if (!item) return;
+        const point = activePoint(item);
+        const bodyBox = boxStyle(item.body_box);
+        const ringBox = boxStyle(item.pin_ring_box);
+        const savedMarkers = pointsForItem(item)
+          .filter((candidate) => candidate.click)
+          .map((candidate) =>
+            marker(
+              candidate.key === point?.key ? "active" : "saved",
+              candidate.click.x,
+              candidate.click.y,
+              candidate.label
+            )
+          )
+          .join("");
+        const estimate =
+          point?.estimate && !point.click
+            ? marker("estimate", point.estimate.x, point.estimate.y, point.label)
+            : "";
+        const contextMarkers = [
+          item.pin1 ? marker("pin1", item.pin1.x, item.pin1.y, `${item.refdes}.1`) : "",
+          item.reference_pin
+            ? marker(
+                "reference",
+                item.reference_pin.x,
+                item.reference_pin.y,
+                `${item.refdes}.${item.reference_pin.pin_number}`
+              )
+            : "",
+        ].join("");
+        const boxes = [
+          bodyBox ? `<span class="box body" style="${bodyBox}"></span>` : "",
+          ringBox ? `<span class="box ring" style="${ringBox}"></span>` : "",
+        ].join("");
+        const pinMarkers = (Array.isArray(item.pins) ? item.pins : []).map(pinMarker).join("");
+        els.stage.insertAdjacentHTML(
+          "beforeend",
+          `${boxes}${pinMarkers}${contextMarkers}${estimate}${savedMarkers}`
+        );
+      }
+      function setActivePointKey(key) {
+        const item = activeItem();
+        const points = pointsForItem(item);
+        state.activePointKey = points.some((point) => point.key === key)
+          ? key
+          : points[0]?.key || "";
+        renderCurrent();
+        renderMarkers();
+      }
+      function selectIndex(index) {
+        const items = currentItems();
+        if (!items.length) return;
+        state.activeIndex = Math.max(0, Math.min(items.length - 1, index));
+        const item = activeItem();
+        state.activePointKey =
+          pointsForItem(item).find((point) => !pointDone(point))?.key ||
+          pointsForItem(item)[0]?.key ||
+          "";
+        renderQueue();
+        renderCurrent();
+        renderMarkers();
+        els.queue
+          .querySelector(`[data-index="${state.activeIndex}"]`)
+          ?.scrollIntoView({ block: "nearest" });
+      }
+      function selectNextOpen() {
+        const items = currentItems();
+        const startPointIndex = Math.max(
+          0,
+          pointsForItem(activeItem()).findIndex((point) => point.key === state.activePointKey) + 1
+        );
+        for (let itemIndex = state.activeIndex; itemIndex < items.length; itemIndex += 1) {
+          const points = pointsForItem(items[itemIndex]);
+          const point = points.find(
+            (candidate, pointIndex) =>
+              pointIndex >= (itemIndex === state.activeIndex ? startPointIndex : 0) &&
+              !pointDone(candidate)
+          );
+          if (point) {
+            state.activeIndex = itemIndex;
+            state.activePointKey = point.key;
+            renderQueue();
+            renderCurrent();
+            renderMarkers();
+            return;
+          }
+        }
+        for (let itemIndex = 0; itemIndex <= state.activeIndex; itemIndex += 1) {
+          const point = pointsForItem(items[itemIndex]).find((candidate) => !pointDone(candidate));
+          if (point) {
+            state.activeIndex = itemIndex;
+            state.activePointKey = point.key;
+            renderQueue();
+            renderCurrent();
+            renderMarkers();
+            return;
+          }
+        }
+      }
+      async function saveClick(x, y) {
+        const item = activeItem();
+        const point = activePoint(item);
+        if (!item || !point) return;
+        try {
+          const response = await postJson("/api/dev/plcc-clicker/click", {
+            photo_id: state.payload.photo.photo_id,
+            refdes: item.refdes,
+            footprint_view: item.footprint_view,
+            point_key: point.key,
+            x,
+            y,
+          });
+          point.click = response.click;
+          renderProgress();
+          renderQueue();
+          renderCurrent();
+          renderMarkers();
+          setStatus(`Saved ${item.refdes} ${point.label}.`, "ok");
+          selectNextOpen();
+        } catch (error) {
+          setStatus(`Save failed: ${error.message}`, "warn");
+        }
+      }
+      function clickOnPhoto(event) {
+        const rect = els.image.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const x = (event.clientX - rect.left) / rect.width;
+        const y = (event.clientY - rect.top) / rect.height;
+        if (x < 0 || x > 1 || y < 0 || y > 1) return;
+        const item = activeItem();
+        if (item && pointInsideBox(item.body_box, x, y)) {
+          setStatus("Body click ignored. Click the visible pin/pad to mark this pin.", "warn");
+          return;
+        }
+        saveClick(x, y);
+      }
+      async function copyJson() {
+        await navigator.clipboard.writeText(JSON.stringify(allSavedClicks(), null, 2));
+        setStatus("Copied JSON.", "ok");
+      }
+      function downloadJson() {
+        const blob = new Blob([`${JSON.stringify(allSavedClicks(), null, 2)}\n`], {
+          type: "application/json",
+        });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = `twgs-plcc-edge-clicks-${state.payload?.photo?.view_name || "photo"}.json`;
+        document.body.append(link);
+        link.click();
+        link.remove();
+        URL.revokeObjectURL(url);
+      }
+      async function load() {
+        setStatus("Loading...");
+        state.payload = await getJson(
+          `/api/dev/plcc-clicker/queue?photo_id=${encodeURIComponent(state.photoId)}`
+        );
+        state.photoId = Number(state.payload?.photo?.photo_id || state.photoId);
+        history.replaceState(
+          null,
+          "",
+          `/plcc-clicker?photo_id=${encodeURIComponent(state.photoId)}`
+        );
+        const imageUrl = photoAssetUrl(state.payload.photo);
+        els.image.src = imageUrl;
+        els.image.alt = state.payload.photo?.view_name || "board photo";
+        els.image.onload = () => {
+          if (!localStorage.getItem("twgs.plccClicker.zoom")) fitPhoto();
+          applyZoom();
+          renderMarkers();
+        };
+        renderPhotoLinks();
+        renderProgress();
+        const firstOpenItem = currentItems().findIndex((item) =>
+          pointsForItem(item).some((point) => !pointDone(point))
+        );
+        selectIndex(firstOpenItem >= 0 ? firstOpenItem : 0);
+        applyZoom();
+        setStatus(`Scratch file: ${state.payload.scratch_path}`);
+      }
+      els.queue.addEventListener("click", (event) => {
+        const button = event.target.closest("[data-index]");
+        if (button) selectIndex(Number(button.dataset.index));
+      });
+      els.pointGrid.addEventListener("click", (event) => {
+        const button = event.target.closest("[data-point-key]");
+        if (button) setActivePointKey(button.dataset.pointKey);
+      });
+      els.stage.addEventListener("click", clickOnPhoto);
+      document
+        .getElementById("previousButton")
+        .addEventListener("click", () => selectIndex(state.activeIndex - 1));
+      document
+        .getElementById("nextButton")
+        .addEventListener("click", () => selectIndex(state.activeIndex + 1));
+      document.getElementById("nextOpenButton").addEventListener("click", selectNextOpen);
+      document
+        .getElementById("copyButton")
+        .addEventListener("click", () =>
+          copyJson().catch((error) => setStatus(error.message, "warn"))
+        );
+      document.getElementById("downloadButton").addEventListener("click", downloadJson);
+      document.getElementById("fitButton").addEventListener("click", fitPhoto);
+      els.zoom.value = String(state.zoom);
+      els.zoom.addEventListener("input", (event) => {
+        state.zoom = Number(event.target.value);
+        applyZoom();
+      });
+      window.addEventListener("resize", renderMarkers);
+      load().catch((error) => {
+        document.body.innerHTML = `<main class="panel"><h1>Load failed</h1><pre>${escapeHtml(error.message)}</pre></main>`;
+      });
+    </script>
+  </body>
+</html>

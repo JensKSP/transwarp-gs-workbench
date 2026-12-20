@@ -1,0 +1,34 @@
+name: Wrong board data
+description: A connection, pin, label, part or marker does not match the board.
+labels: [bug]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Component, pin or net
+      placeholder: U20.13 or DS1
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: What does the Workbench show?
+      description: A link copied from the browser address bar helps.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it show?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How do you know?
+      description: >-
+        For example a continuity check, a datasheet page or a photo you took.
+        Include the board revision and cache size if you checked a real card.
+        Link to documents instead of uploading them.
+    validations:
+      required: true

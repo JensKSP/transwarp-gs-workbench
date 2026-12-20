@@ -1,0 +1,36 @@
+component_type_pinout_id,component_type_id,package_id,datasheet_id,pin_count,pinout_source,evidence_status,notes
+1,3,1,7,14,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 14; expected pins: 14.
+2,5,1,9,14,datasheet,machine_candidate,Extracted from datasheet:pin_functions_table. Rows: 14; expected pins: 14.
+3,6,1,10,14,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 14; expected pins: 14.
+4,7,1,1,14,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 14; expected pins: 14.
+5,8,1,11,14,manual,machine_candidate,Extracted from datasheet_profile:74F08D. Rows: 14; expected pins: 14.
+6,9,1,12,14,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 14; expected pins: 14.
+7,10,1,13,14,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 14; expected pins: 14.
+8,11,1,14,14,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 14; expected pins: 14.
+9,19,1,22,14,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 14; expected pins: 14.
+10,21,1,24,14,manual,machine_candidate,Extracted from datasheet_profile:74F64D. Rows: 14; expected pins: 14.
+11,22,1,25,14,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 14; expected pins: 14.
+12,29,1,31,14,manual,machine_candidate,Extracted from datasheet_profile:74LS30D. Rows: 14; expected pins: 14.
+13,12,2,15,16,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 16; expected pins: 16.
+14,13,2,16,16,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 16; expected pins: 16.
+15,14,2,17,16,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 16; expected pins: 16.
+16,15,2,18,16,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 16; expected pins: 16.
+17,16,2,19,16,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 16; expected pins: 16.
+18,26,2,28,16,manual,machine_candidate,Extracted from datasheet_profile:74LS123D. Rows: 16; expected pins: 16.
+19,27,2,29,16,manual,machine_candidate,Extracted from datasheet_profile:74LS157D. Rows: 16; expected pins: 16.
+20,4,3,8,20,datasheet,machine_candidate,Extracted from datasheet:pin_functions_table. Rows: 20; expected pins: 20.
+21,17,3,20,20,manual,machine_candidate,Extracted from datasheet_profile:74F244DW. Rows: 20; expected pins: 20.
+22,18,3,21,20,manual,machine_candidate,Extracted from datasheet_profile:74F245DW. Rows: 20; expected pins: 20.
+23,20,3,23,20,manual,machine_candidate,Extracted from datasheet_profile:74F521DW. Rows: 20; expected pins: 20.
+24,23,3,26,20,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 20; expected pins: 20.
+25,24,3,27,20,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 20; expected pins: 20.
+26,25,3,27,20,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 20; expected pins: 20.
+27,28,3,30,20,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 20; expected pins: 20.
+28,33,4,33,8,manual,machine_candidate,Extracted from datasheet_profile:X2444P. Rows: 8; expected pins: 8.
+29,30,6,2,20,manual,machine_candidate,Extracted from datasheet_profile:GAL16V8. Rows: 20; expected pins: 20.
+30,31,7,3,24,manual,machine_candidate,Extracted from datasheet_profile:GAL20V8. Rows: 24; expected pins: 24.
+31,1,8,4,28,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 28; expected pins: 28.
+32,2,8,5,28,datasheet,machine_candidate,Extracted from datasheet:top_view_pin_diagram. Rows: 28; expected pins: 28.
+33,32,10,32,44,manual,machine_candidate,Extracted from datasheet_profile:W65C816S. Rows: 44; expected pins: 44.
+34,34,11,34,68,manual,machine_candidate,Extracted from datasheet_profile:XC2064. Rows: 68; expected pins: 68.
+35,35,25,6,8,manual,machine_candidate,Extracted from datasheet_profile:Hybrids HC 1100 HS oscillator. Rows: 4; expected pins: 8. Warnings: partial pinout: 4/8 pins.

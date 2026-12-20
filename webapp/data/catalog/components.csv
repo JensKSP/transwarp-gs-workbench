@@ -1,0 +1,170 @@
+component_id,refdes,category,family_or_type,value_text,package_id,datasheet_id,footprint_id,description,status,notes,component_type_id
+1,U1,ic,74F04D,74F04D,1,\N,\N,IC / logic chip,active,,7
+2,C1,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+3,C2,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+4,C3,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+5,C4,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+6,C5,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+7,C6,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+8,C7,capacitor,Vishay / BC Components ceramic disc capacitor,39pF,19,\N,\N,Capacitor,active,,\N
+9,C8,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+10,C10,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+11,C11,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+12,C12,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+13,C13,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+14,C14,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+15,C15,capacitor,Vishay / BC Components ceramic disc capacitor,39pF,19,\N,\N,Capacitor,active,,\N
+16,C16,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+17,C17,capacitor,Vishay / BC Components ceramic disc capacitor,39pF,19,\N,\N,Capacitor,active,,\N
+18,C18,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+19,C19,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+20,C20,capacitor,Vishay / Cera-Mite ceramic disc capacitor,100pF,19,\N,\N,Capacitor,active,,\N
+21,C21,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+22,C22,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+23,C23,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+24,C24,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+25,C25,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+26,C26,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+27,C27,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+28,C28,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+29,C29,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+30,C30,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+31,C31,capacitor,Vishay / Cera-Mite ceramic disc capacitor,100pF,19,\N,\N,Capacitor,active,,\N
+32,C32,capacitor,Vishay / Cera-Mite ceramic disc capacitor,0.01uF,19,\N,\N,Capacitor,active,,\N
+33,C33,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF,18,\N,\N,Capacitor,active,,\N
+34,C34,capacitor,Vishay / Cera-Mite ceramic disc capacitor,100pF,19,\N,\N,Capacitor,active,,\N
+35,C35,capacitor,Panasonic EB-A radial electrolytic capacitor,10uF,20,\N,\N,Capacitor,active,,\N
+36,C36,capacitor,Panasonic EB-A radial electrolytic capacitor,10uF,20,\N,\N,Capacitor,active,,\N
+37,C37,capacitor,Panasonic EB-A radial electrolytic capacitor,10uF,20,\N,\N,Capacitor,active,,\N
+38,C38,capacitor,Panasonic EB-A radial electrolytic capacitor,10uF,20,\N,\N,Capacitor,active,,\N
+39,CR1,diode,Kingbright green right-angle through-hole LED,green LED,21,\N,\N,Green status LED,active,,\N
+40,DATA,ic,6264 SRAM,IDT7164/MCM6264 8Kx8 Cache Data SRAM,8,\N,\N,IC / cache board memory,active,,2
+41,H1,connector,2x10 vertical female socket,"2x10 vertical female connector, mates with J3",35,\N,\N,2x10 vertical female cache connector/socket.,active,,\N
+42,H2,connector,2x10 vertical female socket,"2x10 vertical female connector, mates with J4",35,\N,\N,2x10 vertical female cache connector/socket.,active,,\N
+43,H3,connector,2x10 vertical female socket,"2x10 vertical female connector, mates with J6",35,\N,\N,2x10 vertical female cache connector/socket.,active,,\N
+44,J1,connector,2x20 vertical male header,2x20 vertical male connector,32,\N,\N,2x20 vertical male connector/header.,active,,\N
+45,J2,connector,1x10 vertical male header,1x10 vertical male connector,33,\N,\N,1x10 vertical male connector/header.,active,,\N
+46,J3,connector,2x10 vertical male header,"2x10 vertical male connector, mates with H1",34,\N,\N,2x10 vertical male cache connector/header.,active,,\N
+47,J4,connector,2x10 vertical male header,"2x10 vertical male connector, mates with H2",34,\N,\N,2x10 vertical male cache connector/header.,active,,\N
+48,J5,connector,2x20 vertical male header,2x20 vertical male CPU connector,32,\N,\N,2x20 vertical male CPU connector/header.,active,,\N
+49,J6,connector,2x10 vertical male header,"2x10 vertical male connector, mates with H3",34,\N,\N,2x10 vertical male cache connector/header.,active,,\N
+50,Q1,transistor,2N3904 NPN small-signal transistor,"Transistor, Reset-/CPU_RESET-Umfeld",13,\N,\N,Transistor,active,,\N
+51,R1,resistor,1/4W 1% axial metal film resistor,200 ohm,22,\N,\N,Resistor,active,,\N
+52,R2,resistor,1/4W 1% axial metal film resistor,100 ohm,22,\N,\N,Resistor,active,,\N
+53,R3,resistor,1/4W 1% axial metal film resistor,27 ohm,22,\N,\N,Resistor,active,,\N
+54,R4,resistor,1/4W 1% axial metal film resistor,47 ohm,22,\N,\N,Resistor,active,,\N
+55,R6,resistor,1/4W 1% axial metal film resistor,100 ohm,22,\N,\N,Resistor,active,,\N
+56,R7,resistor,1/4W 1% axial metal film resistor,5.1 kohm,22,\N,\N,Resistor,active,,\N
+57,R8,resistor,1/4W 1% axial metal film resistor,2.4 kohm,22,\N,\N,Resistor,active,,\N
+58,R9,resistor,1/4W 1% axial metal film resistor,2.4 kohm,22,\N,\N,Resistor,active,,\N
+59,R10,resistor,1/4W 1% axial metal film resistor,100 ohm,22,\N,\N,Resistor,active,,\N
+60,R11,resistor,1/4W 1% axial metal film resistor,27 ohm,22,\N,\N,Resistor,active,,\N
+61,R12,resistor,1/4W 1% axial metal film resistor,100 ohm,22,\N,\N,Resistor,active,,\N
+62,R13,resistor,1/4W 1% axial metal film resistor,1.5 kohm,22,\N,\N,Resistor,active,,\N
+63,R14,resistor,1/4W 1% axial metal film resistor,10 kohm,22,\N,\N,Resistor,active,,\N
+64,R15,resistor,1/4W 1% axial metal film resistor,5.1 kohm,22,\N,\N,Resistor,active,,\N
+65,R16,resistor,1/4W 1% axial metal film resistor,5.1 kohm,22,\N,\N,Resistor,active,,\N
+66,R17,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+67,R18,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+68,R19,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+69,R20,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+70,R21,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+71,R22,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+72,R23,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+73,R24,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+74,R25,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+75,R26,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+76,R27,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+77,R28,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+78,R29,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+79,R30,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+80,R31,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",47 ohm,23,\N,\N,Resistor,active,,\N
+81,R32,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",47 ohm,23,\N,\N,Resistor,active,,\N
+82,R33,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",47 ohm,23,\N,\N,Resistor,active,,\N
+83,R34,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",47 ohm,23,\N,\N,Resistor,active,,\N
+84,R35,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",47 ohm,23,\N,\N,Resistor,active,,\N
+85,R36,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",47 ohm,23,\N,\N,Resistor,active,,\N
+86,R37,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",47 ohm,23,\N,\N,Resistor,active,,\N
+87,R38,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",47 ohm,23,\N,\N,Resistor,active,,\N
+88,R39,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+89,R40,resistor,"SMD chip resistor, approx. 3.0 x 1.5 mm",75 ohm,23,\N,\N,Resistor,active,,\N
+90,ROM,ic,27C256 EPROM,27C256/AT27C256R Cacheboard EPROM,8,\N,\N,IC / cache board memory,active,,1
+91,TAG1,ic,6264 SRAM,IDT7164/MCM6264 8Kx8 Cache-Tag-SRAM,8,\N,\N,IC / cache board memory,active,,2
+92,TAG2,ic,6264 SRAM,IDT7165/MCM6264 8Kx8 Cache-Tag-SRAM,8,\N,\N,IC / cache board memory,active,,2
+93,TC1,trace_cut,"PCB trace-cut mark, not a component",normally connected PCB trace-cut mark,17,\N,\N,PCB trace-cut marker; not a separate replaceable component.,active,,\N
+94,TC2,trace_cut,"PCB trace-cut mark, not a component",normally connected PCB trace-cut mark,17,\N,\N,PCB trace-cut marker; not a separate replaceable component.,active,,\N
+95,TC3,trace_cut,"PCB trace-cut mark, not a component",normally connected PCB trace-cut mark,17,\N,\N,PCB trace-cut marker; not a separate replaceable component.,active,,\N
+96,TC4,trace_cut,"PCB trace-cut mark, not a component",normally connected PCB trace-cut mark,17,\N,\N,PCB trace-cut marker; not a separate replaceable component.,active,,\N
+97,TC5,trace_cut,"PCB trace-cut mark, not a component",normally connected PCB trace-cut mark,17,\N,\N,PCB trace-cut marker; not a separate replaceable component.,active,,\N
+98,TC6,trace_cut,"PCB trace-cut mark, not a component",normally connected PCB trace-cut mark,17,\N,\N,PCB trace-cut marker; not a separate replaceable component.,active,,\N
+99,TC7,trace_cut,"PCB trace-cut mark, not a component",normally connected PCB trace-cut mark,17,\N,\N,PCB trace-cut marker; not a separate replaceable component.,active,,\N
+100,U2,ic,74F139D,74F139D,2,\N,\N,IC / logic chip,active,,13
+101,U3,ic,74F138D,74F138D,2,\N,\N,IC / logic chip,active,,12
+102,U4,ic,74F11D,74F11D,1,\N,\N,IC / logic chip,active,,10
+103,U5,ic,74F32D,74F32D,1,\N,\N,IC / logic chip,active,,19
+104,U6,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+105,U7,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+106,U8,ic,74HCTLS573S,74HCTLS573S,3,\N,\N,IC / logic chip,active,,25
+107,U9,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+108,U10,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+109,U11,ic,74LS245DW,74LS245DW,3,\N,\N,IC / logic chip,active,,28
+110,U12,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+111,U13,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+112,U14,ic,74LS245DW,74LS245DW,3,\N,\N,IC / logic chip,active,,28
+113,U15,ic,W65C816S,W65C816S6PL-S,10,\N,\N,IC / logic chip,active,,32
+114,U16,ic,74F521DW,74F521DW,3,\N,\N,IC / logic chip,active,,20
+115,U17,ic,74F244DW,74F244DW,3,\N,\N,IC / logic chip,active,,17
+116,U18,ic,74HCT373DW,74HCT373DW,3,\N,\N,IC / logic chip,active,,23
+117,U19,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+118,U20,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+119,U21,ic,74AC245DW,74AC245DW,3,\N,\N,IC / logic chip,active,,4
+120,U22,ic,74F157D,74F157D,2,\N,\N,IC / logic chip,active,,15
+121,U23,ic,74F175D,74F175D,2,\N,\N,IC / logic chip,active,,16
+122,U24,ic,74AC04D,74AC04D,1,\N,\N,IC / logic chip,active,,3
+123,U25,ic,74F00D,74F00D,1,\N,\N,IC / logic chip,active,,6
+124,U26,ic,74F32D,74F32D,1,\N,\N,IC / logic chip,active,,19
+125,U27,ic,74F08D,74F08D,1,\N,\N,IC / logic chip,active,,8
+126,U28,ic,GAL16V8,GAL1 16V8,6,\N,\N,IC / logic chip,active,,30
+127,U29,ic,GAL16V8,GAL2 16V8,6,\N,\N,IC / logic chip,active,,30
+128,U30,ic,74F74D,74F74D,1,\N,\N,IC / logic chip,active,,22
+129,U31,ic,74LS157D,74LS157D,2,\N,\N,IC / logic chip,active,,27
+130,U32,ic,74F125D,74F125D,1,\N,\N,IC / logic chip,active,,11
+131,U33,ic,74F74D,74F74D,1,\N,\N,IC / logic chip,active,,22
+132,U34,oscillator,Hybrids HC 1100 HS oscillator,20.00 MHz,25,\N,\N,Hybrids HC 1100 HS 20.00 MHz oscillator.,active,,35
+133,U35,ic,74F74D,74F74D,1,\N,\N,IC / logic chip,active,,22
+134,U36,ic,74F138D,74F138D,2,\N,\N,IC / logic chip,active,,12
+135,U37,ic,X2444P,X2444P,4,\N,\N,IC / logic chip,active,,33
+136,U38,ic,GAL20V8,GAL3 20V8,7,\N,\N,IC / logic chip,active,,31
+137,U39,ic,GAL16V8,GAL6 16V8,6,\N,\N,IC / logic chip,active,,30
+138,U40,ic,74F04D,74F04D,1,\N,\N,IC / logic chip,active,,7
+139,U41,ic,GAL20V8,GAL4 20V8,7,\N,\N,IC / logic chip,active,,31
+140,U42,ic,GAL16V8,GAL7 16V8,6,\N,\N,IC / logic chip,active,,30
+141,U43,ic,GAL20V8,GAL5 20V8,7,\N,\N,IC / logic chip,active,,31
+142,U44,ic,GAL16V8,GAL8 16V8,6,\N,\N,IC / logic chip,active,,30
+143,U45,ic,74F74D,74F74D,1,\N,\N,IC / logic chip,active,,22
+144,U46,ic,74F153D,74F153D,2,\N,\N,IC / logic chip,active,,14
+145,U47,ic,74F10D,74F10D,1,\N,\N,IC / logic chip,active,,9
+146,U48,ic,74F04D,74F04D,1,\N,\N,IC / logic chip,active,,7
+147,U49,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+148,U50,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+149,U51,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+150,U52,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+151,U53,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+152,U54,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+153,U55,ic,74F244DW,74F244DW,3,\N,\N,IC / logic chip,active,,17
+154,U56,ic,74F521DW,74F521DW,3,\N,\N,IC / logic chip,active,,20
+155,U57,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+156,U58,ic,74HCT573D,74HCT573D,3,\N,\N,IC / logic chip,active,,24
+157,U59,ic,74F245DW,74F245DW,3,\N,\N,IC / logic chip,active,,18
+158,U60,ic,74AC74D,74AC74D,1,\N,\N,IC / logic chip,active,,5
+159,U61,ic,74LS30D,74LS30D,1,\N,\N,IC / logic chip,active,,29
+160,U62,ic,74F64D,74F64D,1,\N,\N,IC / logic chip,active,,21
+161,U63,ic,74LS123D,74LS123D,2,\N,\N,IC / logic chip,active,,26
+162,U64,ic,XC2064,XC2064-PLC68,11,\N,\N,IC / logic chip,active,,34
+163,CB_C1,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF; confirmed marking ZES / 940,18,\N,\N,Capacitor,active,,\N
+164,CB_C2,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF; confirmed marking ZES / 940,18,\N,\N,Capacitor,active,,\N
+165,CB_C3,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF; confirmed marking ZES / 940,18,\N,\N,Capacitor,active,,\N
+166,CB_C4,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF; confirmed marking ZES / 940,18,\N,\N,Capacitor,active,,\N
+167,CB_C5,capacitor,KEMET AxiMax 400 Comm Z5U,0.33uF; confirmed marking ZES / 940,18,\N,\N,Capacitor,active,,\N
+168,R5,resistor,10-pin resistor network,10 kohm resistor network; confirmed marking BI L101C 103,24,\N,\N,Only resistor network on the board,active,,\N
+169,SLOT,connector,Apple II/IIgs 50-pin peripheral card-edge interface,Apple II system slot connector,36,\N,\N,Logical connector representing the host Apple II/IIgs system-bus card slot.,active,,\N

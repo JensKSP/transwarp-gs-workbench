@@ -1,0 +1,39 @@
+{
+  "name": "transwarp-gs-workbench",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint:web": "npm run lint:extract && npm run lint:js && npm run lint:css && npm run lint:html",
+    "lint:extract": "python3 extract_web_assets.py --out webapp/.lint/web",
+    "lint:js": "eslint \".lint/web/**/*.js\"",
+    "lint:css": "stylelint \".lint/web/**/*.css\"",
+    "lint:html": "htmlhint \".lint/web/**/*.html\"",
+    "build:old-browsers": "node build_old_browsers.mjs",
+    "test:e2e:http": "node tests/e2e_http_smoke.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@taplo/cli": "^0.7.0",
+    "esbuild-wasm": "^0.28.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "htmlhint": "^1.6.3",
+    "markdownlint-cli2": "^0.24.2",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "stylelint": "^18.2.0"
+  },
+  "overrides": {
+    "htmlhint": {
+      "glob": "^14.0.6"
+    },
+    "js-yaml": "^4.3.3",
+    "markdownlint-cli2": {
+      "markdown-it": "^14.3.3",
+      "smol-toml": "^1.9.1"
+    },
+    "micromark-extension-math": {
+      "katex": "0.18.4"
+    }
+  }
+}

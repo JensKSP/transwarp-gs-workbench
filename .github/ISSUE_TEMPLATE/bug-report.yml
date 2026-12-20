@@ -1,0 +1,32 @@
+name: Software problem
+description: The build, server, viewers, API or MCP tools do not work as described.
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the steps, what you expected and any error message.
+    validations:
+      required: true
+  - type: dropdown
+    id: setup
+    attributes:
+      label: How do you run the Workbench?
+      options:
+        - make dev
+        - Python without Make
+        - Docker Compose
+        - Hosted site
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and browser
+      placeholder: Debian 13, Firefox 140
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Open **About / Imprint** in the Workbench. In a checkout, add the output of `git rev-parse --short HEAD`.

@@ -1,0 +1,13 @@
+* text=auto
+*.py text eol=lf
+*.csv text eol=lf
+*.sql text eol=lf
+*.svg text eol=lf
+*.json text eol=lf
+*.kicad_mod -text
+*.ABL -text
+*.jed -text
+*.bin binary
+*.pdf binary
+*.jpg binary
+third-party/** linguist-vendored

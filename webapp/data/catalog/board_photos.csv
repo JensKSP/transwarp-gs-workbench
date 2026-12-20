@@ -1,0 +1,6 @@
+photo_id,board,side,view_name,source_artifact_id,width_px,height_px,notes
+1,main,front,front,2,6447,1876,
+2,main,front,front_exposed,3,6430,1900,
+3,main,back,back,4,6388,1919,
+4,cache,front,cache_board_front,5,2521,1634,
+5,cache,back,cache_board_back,6,2243,1462,

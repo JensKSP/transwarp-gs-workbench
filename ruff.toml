@@ -1,0 +1,13 @@
+target-version = "py313"
+
+[lint]
+# Syntax and import errors, undefined or unused names, and likely bugs.
+select = ["E4", "E7", "E9", "F", "B", "PLE"]
+# Some coordinate lists drop an unpaired last value on purpose.
+ignore = ["B905"]
+
+[lint.per-file-ignores]
+# These scripts add the repository root to sys.path before importing from it.
+"tools/*.py" = ["E402"]
+# The flush helpers are only called within the loop pass that defines them.
+"tools/dry_run_extract_schematic_nets.py" = ["B023"]

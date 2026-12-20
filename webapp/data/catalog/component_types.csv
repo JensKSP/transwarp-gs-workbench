@@ -1,0 +1,36 @@
+component_type_id,category,type_name,package_id,representative_value_text,description,status,evidence_status,notes
+1,ic,27C256 EPROM,8,27C256/AT27C256R Cacheboard EPROM,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: ROM
+2,ic,6264 SRAM,8,IDT7164/MCM6264 8Kx8 Cache Data SRAM,Type-level catalog entry seeded from active Workbench components.,active,imported,"Seeded from component refs: DATA, TAG1, TAG2"
+3,ic,74AC04D,1,74AC04D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U24
+4,ic,74AC245DW,3,74AC245DW,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U21
+5,ic,74AC74D,1,74AC74D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U60
+6,ic,74F00D,1,74F00D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U25
+7,ic,74F04D,1,74F04D,Type-level catalog entry seeded from active Workbench components.,active,imported,"Seeded from component refs: U1, U40, U48"
+8,ic,74F08D,1,74F08D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U27
+9,ic,74F10D,1,74F10D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U47
+10,ic,74F11D,1,74F11D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U4
+11,ic,74F125D,1,74F125D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U32
+12,ic,74F138D,2,74F138D,Type-level catalog entry seeded from active Workbench components.,active,imported,"Seeded from component refs: U3, U36"
+13,ic,74F139D,2,74F139D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U2
+14,ic,74F153D,2,74F153D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U46
+15,ic,74F157D,2,74F157D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U22
+16,ic,74F175D,2,74F175D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U23
+17,ic,74F244DW,3,74F244DW,Type-level catalog entry seeded from active Workbench components.,active,imported,"Seeded from component refs: U17, U55"
+18,ic,74F245DW,3,74F245DW,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U59
+19,ic,74F32D,1,74F32D,Type-level catalog entry seeded from active Workbench components.,active,imported,"Seeded from component refs: U5, U26"
+20,ic,74F521DW,3,74F521DW,Type-level catalog entry seeded from active Workbench components.,active,imported,"Seeded from component refs: U16, U56"
+21,ic,74F64D,1,74F64D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U62
+22,ic,74F74D,1,74F74D,Type-level catalog entry seeded from active Workbench components.,active,imported,"Seeded from component refs: U30, U33, U35, U45"
+23,ic,74HCT373DW,3,74HCT373DW,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U18
+24,ic,74HCT573D,3,74HCT573D,Type-level catalog entry seeded from active Workbench components.,active,imported,"Seeded from component refs: U6, U7, U9, U10, U12, U13, U19, U20, U49, U50, U51, U52, U53, U54, U57, U58"
+25,ic,74HCTLS573S,3,74HCTLS573S,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U8
+26,ic,74LS123D,2,74LS123D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U63
+27,ic,74LS157D,2,74LS157D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U31
+28,ic,74LS245DW,3,74LS245DW,Type-level catalog entry seeded from active Workbench components.,active,imported,"Seeded from component refs: U11, U14"
+29,ic,74LS30D,1,74LS30D,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U61
+30,ic,GAL16V8,6,GAL1 16V8,Type-level catalog entry seeded from active Workbench components.,active,imported,"Seeded from component refs: U28, U29, U39, U42, U44"
+31,ic,GAL20V8,7,GAL3 20V8,Type-level catalog entry seeded from active Workbench components.,active,imported,"Seeded from component refs: U38, U41, U43"
+32,ic,W65C816S,10,W65C816S6PL-S,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U15
+33,ic,X2444P,4,X2444P,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U37
+34,ic,XC2064,11,XC2064-PLC68,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U64
+35,oscillator,Hybrids HC 1100 HS oscillator,25,20.00 MHz,Type-level catalog entry seeded from active Workbench components.,active,imported,Seeded from component refs: U34

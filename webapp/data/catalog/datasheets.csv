@@ -1,0 +1,35 @@
+datasheet_id,title,manufacturer,source_artifact_id,notes
+1,SN74F04 Hex Inverters,Texas Instruments,1,Linked from component inventory import.
+2,GAL16V8 Generic Array Logic,Lattice Semiconductor,9,Linked from component inventory import.
+3,GAL20V8 Generic Array Logic,Lattice Semiconductor,10,Linked from component inventory import.
+4,AT27C256R 256Kbit OTP EPROM,Microchip,11,Linked from component inventory import.
+5,MCM6264C 8K x 8 Fast Static RAM,Motorola,12,Linked from component inventory import.
+6,DIP-14 5V Oscillator Generic Package Reference,QCrystal,13,Linked from component inventory import.
+7,SN74AC04 Hex Inverters,Texas Instruments,14,Linked from component inventory import.
+8,SN74AC245 Octal Bus Transceivers,Texas Instruments,15,Linked from component inventory import.
+9,SN74AC74 Dual D-Type Positive-Edge-Triggered Flip-Flops,Texas Instruments,16,Linked from component inventory import.
+10,SN74F00 Quad 2-Input NAND Gates,Texas Instruments,17,Linked from component inventory import.
+11,SN74F08 Quad 2-Input AND Gates,Texas Instruments,18,Linked from component inventory import.
+12,SN74F10 Triple 3-Input NAND Gates,Texas Instruments,19,Linked from component inventory import.
+13,SN74F11 Triple 3-Input Positive-AND Gates,Texas Instruments,20,Linked from component inventory import.
+14,SN74F125 Quad Bus Buffer Gates With 3-State Outputs,Texas Instruments,21,Linked from component inventory import.
+15,SN74F138 3-Line To 8-Line Decoders/Demultiplexers,Texas Instruments,22,Linked from component inventory import.
+16,SN74F139 Dual 2-Line To 4-Line Decoders/Demultiplexers,Texas Instruments / mirror,23,Linked from component inventory import.
+17,SN74F153 Dual 4-Line To 1-Line Data Selectors/Multiplexers,Texas Instruments,24,Linked from component inventory import.
+18,SN74F157 Quadruple 2-Line To 1-Line Data Selectors/Multiplexers,Texas Instruments,25,Linked from component inventory import.
+19,SN74F175 Quad D-Type Flip-Flops,Texas Instruments,26,Linked from component inventory import.
+20,SN74F244 Octal Buffers/Drivers,Texas Instruments,27,Linked from component inventory import.
+21,SN74F245 Octal Bus Transceivers,Texas Instruments,28,Linked from component inventory import.
+22,SN74F32 Quad 2-Input OR Gates,Texas Instruments,29,Linked from component inventory import.
+23,SN74F521 8-Bit Identity Comparators,Texas Instruments,30,Linked from component inventory import.
+24,74F64 Dual 4-2-3-2-Input AOI Gates,Fairchild / mirror,31,Linked from component inventory import.
+25,SN74F74 Dual D-Type Positive-Edge-Triggered Flip-Flops,Texas Instruments,32,Linked from component inventory import.
+26,SN74HCT373 Octal Transparent D-Type Latches,Texas Instruments,33,Linked from component inventory import.
+27,SN74HCT573 Octal Transparent D-Type Latches,Texas Instruments,34,Linked from component inventory import.
+28,SN74LS123 Dual Retriggerable Monostable Multivibrators,Texas Instruments,35,Linked from component inventory import.
+29,SN74LS157 Quadruple 2-Line To 1-Line Data Selectors/Multiplexers,Texas Instruments,36,Linked from component inventory import.
+30,SN74LS245 Octal Bus Transceivers,Texas Instruments,37,Linked from component inventory import.
+31,SN74LS30 8-Input NAND Gates,Texas Instruments,38,Linked from component inventory import.
+32,W65C816S 16-bit Microprocessor,Western Design Center,39,Linked from component inventory import.
+33,X2444/X2444P Nonvolatile Static RAM,Xicor,40,Linked from component inventory import.
+34,XC2000 Logic Cell Array Families / XC2064,Xilinx,41,Linked from component inventory import.

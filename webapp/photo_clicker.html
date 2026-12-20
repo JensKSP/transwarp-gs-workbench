@@ -1,0 +1,1208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow,noarchive,noimageindex,nosnippet" />
+    <title>TWGS Photo Component Clicker</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f5f6f2;
+        --panel: #ffffff;
+        --text: #1c2830;
+        --muted: #60717a;
+        --line: #d6ddd7;
+        --accent: #0e5f68;
+        --ok: #207349;
+        --warn: #9a5a00;
+        --center: #eef2f0;
+        --pin1: #e44a3d;
+        --reference: #146a9f;
+        --saved: #23784f;
+        --active: #f0b429;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          14px/1.45 system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        display: grid;
+        gap: 10px;
+        padding: 12px 16px;
+        border-bottom: 1px solid var(--line);
+        background: var(--panel);
+      }
+      h1 {
+        margin: 0;
+        color: var(--accent);
+        font-size: 18px;
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(320px, 410px) minmax(0, 1fr);
+        gap: 12px;
+        padding: 12px;
+      }
+      button,
+      select,
+      input {
+        font: inherit;
+      }
+      button,
+      select,
+      input[type="search"] {
+        min-height: 32px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--panel);
+        color: var(--text);
+      }
+      button {
+        padding: 0 10px;
+        cursor: pointer;
+      }
+      button:hover,
+      button:focus-visible,
+      select:focus-visible,
+      input:focus-visible {
+        border-color: #8fb2a2;
+        outline: none;
+      }
+      label {
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .photo-links,
+      .toolbar,
+      .actions,
+      .mode-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        align-items: center;
+      }
+      .photo-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 30px;
+        padding: 0 10px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: #fbfbfa;
+        color: var(--accent);
+        font-weight: 750;
+        text-decoration: none;
+      }
+      .photo-link.active {
+        background: #e7f0ec;
+        border-color: #b8d2c7;
+      }
+      .panel {
+        display: grid;
+        gap: 10px;
+        align-content: start;
+        min-width: 0;
+        border: 1px solid var(--line);
+        background: var(--panel);
+        padding: 12px;
+      }
+      .panel h2,
+      .panel h3,
+      .panel p {
+        margin: 0;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .controls {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+      .controls label {
+        display: grid;
+        gap: 4px;
+      }
+      .controls input[type="search"],
+      .controls select {
+        width: 100%;
+        padding: 0 8px;
+      }
+      .mode-group button {
+        min-width: 68px;
+      }
+      .mode-group button.active {
+        border-color: #86ad9d;
+        background: #e8f4ee;
+        color: var(--accent);
+        font-weight: 800;
+      }
+      .progress {
+        display: grid;
+        gap: 5px;
+      }
+      .progress-bar {
+        height: 8px;
+        border-radius: 999px;
+        background: #e7ece8;
+        overflow: hidden;
+      }
+      .progress-bar span {
+        display: block;
+        width: var(--progress, 0%);
+        height: 100%;
+        background: var(--ok);
+      }
+      .current {
+        display: grid;
+        gap: 7px;
+      }
+      .current strong {
+        color: var(--accent);
+      }
+      .coordinate-grid {
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        gap: 3px 8px;
+        font-size: 12px;
+      }
+      .coordinate-grid dt {
+        color: var(--muted);
+        font-weight: 750;
+      }
+      .coordinate-grid dd {
+        margin: 0;
+        overflow-wrap: anywhere;
+      }
+      .queue {
+        display: grid;
+        gap: 5px;
+        max-height: calc(100vh - 390px);
+        overflow: auto;
+      }
+      .queue button {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 8px;
+        width: 100%;
+        min-height: 42px;
+        padding: 7px 9px;
+        text-align: left;
+      }
+      .queue button.active {
+        border-color: #82a998;
+        background: #edf7f1;
+      }
+      .queue-label {
+        font-weight: 800;
+        overflow-wrap: anywhere;
+      }
+      .queue-target {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .badge {
+        align-self: start;
+        padding: 1px 7px;
+        border-radius: 999px;
+        background: #f4f7f5;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 800;
+      }
+      .badge.done {
+        background: #eaf7ef;
+        color: var(--ok);
+      }
+      .empty {
+        padding: 12px;
+        border: 1px dashed var(--line);
+        color: var(--muted);
+        background: #fbfbfa;
+      }
+      .status {
+        min-height: 18px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .status.warn {
+        color: var(--warn);
+        font-weight: 800;
+      }
+      .status.ok {
+        color: var(--ok);
+        font-weight: 800;
+      }
+      .photo-scroll {
+        width: 100%;
+        max-height: calc(100vh - 180px);
+        overflow: auto;
+        border: 1px solid var(--line);
+        background: #252b2e;
+      }
+      .photo-stage {
+        position: relative;
+        display: inline-block;
+        min-width: 420px;
+        cursor: crosshair;
+      }
+      .photo-stage img {
+        display: block;
+        width: 100%;
+        height: auto;
+        user-select: none;
+        -webkit-user-drag: none;
+      }
+      .marker,
+      .box,
+      .edit-box {
+        position: absolute;
+      }
+      .marker,
+      .box {
+        pointer-events: none;
+      }
+      .marker {
+        width: 12px;
+        height: 12px;
+        border: 1px solid #fff;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+      }
+      .marker.center {
+        width: 9px;
+        height: 9px;
+        background: var(--center);
+        opacity: 0.85;
+      }
+      .marker.pin1 {
+        background: var(--pin1);
+      }
+      .marker.reference {
+        width: 16px;
+        height: 16px;
+        background: var(--reference);
+      }
+      .marker.saved {
+        width: 8px;
+        height: 8px;
+        background: var(--saved);
+      }
+      .marker.active-saved {
+        width: 18px;
+        height: 18px;
+        background: var(--active);
+      }
+      .box {
+        border: 1px solid rgba(20, 106, 159, 0.42);
+        background: rgba(20, 106, 159, 0.025);
+      }
+      .box.saved-box {
+        border-color: rgba(35, 120, 79, 0.46);
+        background: rgba(35, 120, 79, 0.02);
+      }
+      .edit-box {
+        border: 1px solid rgba(240, 180, 41, 0.95);
+        background: rgba(240, 180, 41, 0.025);
+        cursor: move;
+        pointer-events: auto;
+        z-index: 3;
+      }
+      .box-handle {
+        position: absolute;
+        width: 12px;
+        height: 12px;
+        border: 1px solid rgba(20, 41, 48, 0.65);
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.86);
+        pointer-events: auto;
+      }
+      .box-handle[data-box-handle="n"] {
+        top: 0;
+        left: 50%;
+        cursor: ns-resize;
+        transform: translate(-50%, -50%);
+      }
+      .box-handle[data-box-handle="s"] {
+        bottom: 0;
+        left: 50%;
+        cursor: ns-resize;
+        transform: translate(-50%, 50%);
+      }
+      .box-handle[data-box-handle="e"] {
+        top: 50%;
+        right: 0;
+        cursor: ew-resize;
+        transform: translate(50%, -50%);
+      }
+      .box-handle[data-box-handle="w"] {
+        top: 50%;
+        left: 0;
+        cursor: ew-resize;
+        transform: translate(-50%, -50%);
+      }
+      .box-handle[data-box-handle="nw"] {
+        top: 0;
+        left: 0;
+        cursor: nwse-resize;
+        transform: translate(-50%, -50%);
+      }
+      .box-handle[data-box-handle="ne"] {
+        top: 0;
+        right: 0;
+        cursor: nesw-resize;
+        transform: translate(50%, -50%);
+      }
+      .box-handle[data-box-handle="sw"] {
+        bottom: 0;
+        left: 0;
+        cursor: nesw-resize;
+        transform: translate(-50%, 50%);
+      }
+      .box-handle[data-box-handle="se"] {
+        right: 0;
+        bottom: 0;
+        cursor: nwse-resize;
+        transform: translate(50%, 50%);
+      }
+      .marker-label {
+        position: absolute;
+        left: 14px;
+        top: -9px;
+        padding: 1px 5px;
+        border-radius: 4px;
+        background: rgba(255, 255, 255, 0.92);
+        color: var(--text);
+        font-size: 11px;
+        font-weight: 850;
+        white-space: nowrap;
+      }
+      @media (max-width: 980px) {
+        main {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .queue {
+          max-height: 280px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Photo Component Clicker</h1>
+      <nav id="photoLinks" class="photo-links" aria-label="Photos"></nav>
+    </header>
+    <main>
+      <aside class="panel">
+        <div class="progress">
+          <h2 id="photoTitle">Photo</h2>
+          <p id="progressText" class="meta"></p>
+          <div class="progress-bar"><span id="progressBar"></span></div>
+        </div>
+        <div class="controls">
+          <label>
+            Scope
+            <select id="scopeSelect">
+              <option value="derived">Derived</option>
+              <option value="through">Through-hole</option>
+              <option value="back-review">Back review</option>
+              <option value="missing">Missing</option>
+              <option value="open">Open</option>
+              <option value="all">All</option>
+            </select>
+          </label>
+          <label>
+            Find
+            <input id="searchInput" type="search" autocomplete="off" />
+          </label>
+        </div>
+        <div class="mode-group" role="group" aria-label="Click mode">
+          <button type="button" data-mode="box">Box</button>
+          <button type="button" data-mode="center">Center</button>
+          <button type="button" data-mode="pin1">Pin 1</button>
+          <button type="button" data-mode="reference_pin">Ref pin</button>
+        </div>
+        <section class="current" id="currentPanel"></section>
+        <div class="actions">
+          <button id="previousButton" type="button">Previous</button>
+          <button id="nextButton" type="button">Next</button>
+          <button id="nextOpenButton" type="button">Next Open</button>
+        </div>
+        <div class="actions">
+          <button id="initBoxButton" type="button">Init Box</button>
+          <button id="saveBoxButton" type="button">Save Box</button>
+          <button id="copyButton" type="button">Copy JSON</button>
+          <button id="downloadButton" type="button">Download JSON</button>
+          <label><input id="autoNextToggle" type="checkbox" checked /> Auto-next</label>
+        </div>
+        <p id="status" class="status"></p>
+        <div id="queue" class="queue"></div>
+      </aside>
+      <section class="panel">
+        <div class="toolbar">
+          <label for="zoomRange">Zoom</label>
+          <input id="zoomRange" type="range" min="0.15" max="3" step="0.05" value="0.35" />
+          <button id="fitButton" type="button">Fit</button>
+        </div>
+        <div id="photoScroll" class="photo-scroll">
+          <div id="photoStage" class="photo-stage">
+            <img id="photoImage" alt="" />
+          </div>
+        </div>
+      </section>
+    </main>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const state = {
+        photoId: Number(params.get("photo_id") || 5),
+        payload: null,
+        activeIndex: 0,
+        zoom: Number(localStorage.getItem("twgs.photoClicker.zoom") || "0.35"),
+        mode: params.get("mode") || localStorage.getItem("twgs.photoClicker.mode") || "box",
+        scope: params.get("scope") || localStorage.getItem("twgs.photoClicker.scope") || "derived",
+        search: "",
+        boxDrag: null,
+        suppressPhotoClick: false,
+      };
+      const els = {
+        photoLinks: document.getElementById("photoLinks"),
+        photoTitle: document.getElementById("photoTitle"),
+        progressText: document.getElementById("progressText"),
+        progressBar: document.getElementById("progressBar"),
+        currentPanel: document.getElementById("currentPanel"),
+        queue: document.getElementById("queue"),
+        status: document.getElementById("status"),
+        scroll: document.getElementById("photoScroll"),
+        stage: document.getElementById("photoStage"),
+        image: document.getElementById("photoImage"),
+        zoom: document.getElementById("zoomRange"),
+        scope: document.getElementById("scopeSelect"),
+        search: document.getElementById("searchInput"),
+        autoNext: document.getElementById("autoNextToggle"),
+        initBox: document.getElementById("initBoxButton"),
+        saveBox: document.getElementById("saveBoxButton"),
+      };
+      function text(value) {
+        return String(value ?? "");
+      }
+      function escapeHtml(value) {
+        return text(value).replace(
+          /[&<>"']/g,
+          (char) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[char]
+        );
+      }
+      async function getJson(path) {
+        const response = await fetch(path, { cache: "no-store" });
+        if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
+        return response.json();
+      }
+      async function postJson(path, payload) {
+        const response = await fetch(path, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok)
+          throw new Error(data.error || `${response.status} ${response.statusText}`);
+        return data;
+      }
+      function photoAssetUrl(photo) {
+        const path = text(photo?.local_path);
+        if (path.startsWith("webapp/assets/"))
+          return `/assets/${path.slice("webapp/assets/".length)}`;
+        if (path.startsWith("assets/")) return `/${path}`;
+        return path;
+      }
+      function allItems() {
+        return Array.isArray(state.payload?.items) ? state.payload.items : [];
+      }
+      function clickForMode(item, mode = state.mode) {
+        return item?.clicks?.[mode] || null;
+      }
+      function savedOrDraftBox(item) {
+        return item?.workingBox || item?.clicks?.box || null;
+      }
+      function existingBox(item) {
+        return item?.box || boxFromCenter(item?.center) || null;
+      }
+      function currentBox(item) {
+        return savedOrDraftBox(item) || existingBox(item) || inferredBox(item);
+      }
+      function pointInsideBox(point, box) {
+        const normalized = normalizeBox(box);
+        if (!point || !normalized) return false;
+        const x = Number(point.x);
+        const y = Number(point.y);
+        return (
+          x >= normalized.bbox_x1 &&
+          x <= normalized.bbox_x2 &&
+          y >= normalized.bbox_y1 &&
+          y <= normalized.bbox_y2
+        );
+      }
+      function clickWouldHitComponentBody(item, point) {
+        if (!["pin1", "reference_pin"].includes(state.mode)) return false;
+        return pointInsideBox(point, currentBox(item));
+      }
+      function existingForMode(item, mode = state.mode) {
+        if (!item) return null;
+        if (mode === "box") return existingBox(item);
+        if (mode === "center") return item.center;
+        if (mode === "pin1") return item.pin1;
+        return item.target?.position || null;
+      }
+      function isDerived(item) {
+        return (
+          item?.center?.source_kind === "machine" ||
+          item?.pin1?.source_kind === "machine" ||
+          item?.target?.position?.derivation_method === "mirrored_front_solder_side_projection_v1"
+        );
+      }
+      function missingModes(item) {
+        const modes = [];
+        if (!clickForMode(item, "box")) modes.push("box");
+        if (!clickForMode(item, "pin1")) modes.push("pin1");
+        if (item?.target?.pin_number && !clickForMode(item, "reference_pin"))
+          modes.push("reference_pin");
+        return modes;
+      }
+      function itemIsComplete(item) {
+        return missingModes(item).length === 0;
+      }
+      function missingLabel(item) {
+        const labels = missingModes(item).map((mode) => modeLabel(mode));
+        return labels.length ? `missing ${labels.join(", ")}` : "complete";
+      }
+      function itemMatchesScope(item) {
+        if (state.scope === "all") return true;
+        if (state.scope === "derived") return isDerived(item);
+        if (state.scope === "through") return Boolean(item.is_through_hole_like);
+        if (state.scope === "back-review") {
+          return (
+            text(state.payload?.photo?.view_name).includes("back") && item.is_through_hole_like
+          );
+        }
+        if (state.scope === "missing") return !itemIsComplete(item);
+        if (state.scope === "open") return !clickForMode(item);
+        return true;
+      }
+      function visibleItems() {
+        const needle = state.search.trim().toUpperCase();
+        return allItems().filter((item) => {
+          if (!itemMatchesScope(item)) return false;
+          if (!needle) return true;
+          const haystack = [
+            item.refdes,
+            item.category,
+            item.family_or_type,
+            item.value_text,
+            item.package_name,
+          ]
+            .map(text)
+            .join(" ")
+            .toUpperCase();
+          return haystack.includes(needle);
+        });
+      }
+      function activeItem() {
+        return visibleItems()[state.activeIndex] || null;
+      }
+      function setStatus(message, tone = "") {
+        els.status.textContent = message;
+        els.status.className = `status ${tone}`.trim();
+      }
+      function normalizedStyle(x, y) {
+        return `left:${Number(x) * 100}%;top:${Number(y) * 100}%`;
+      }
+      function formatPoint(point) {
+        if (!point || !Number.isFinite(Number(point.x)) || !Number.isFinite(Number(point.y)))
+          return "";
+        return `${Number(point.x).toFixed(6)}, ${Number(point.y).toFixed(6)}`;
+      }
+      function modeLabel(mode = state.mode) {
+        if (mode === "box") return "Box";
+        if (mode === "pin1") return "Pin 1";
+        if (mode === "reference_pin") return "Reference pin";
+        return "Center";
+      }
+      function targetLabel(item) {
+        const pin = item?.target?.pin_number;
+        return pin ? `${item.refdes}.${pin}` : "";
+      }
+      function boxFromCenter(center) {
+        if (!center || center.bbox_x1 == null || center.bbox_y1 == null) return null;
+        return normalizeBox({
+          bbox_x1: center.bbox_x1,
+          bbox_y1: center.bbox_y1,
+          bbox_x2: center.bbox_x2,
+          bbox_y2: center.bbox_y2,
+        });
+      }
+      function inferredBox(item) {
+        if (!item) return null;
+        const center = clickForMode(item, "center") || item.center;
+        const pin1 = clickForMode(item, "pin1") || item.pin1;
+        const ref = clickForMode(item, "reference_pin") || item.target?.position;
+        if (pin1 && ref) {
+          const minX = Math.min(Number(pin1.x), Number(ref.x));
+          const maxX = Math.max(Number(pin1.x), Number(ref.x));
+          const minY = Math.min(Number(pin1.y), Number(ref.y));
+          const maxY = Math.max(Number(pin1.y), Number(ref.y));
+          const padX = Math.max((maxX - minX) * 0.12, 0.006);
+          const padY = Math.max((maxY - minY) * 0.12, 0.006);
+          return normalizeBox({
+            bbox_x1: minX - padX,
+            bbox_y1: minY - padY,
+            bbox_x2: maxX + padX,
+            bbox_y2: maxY + padY,
+          });
+        }
+        if (center) {
+          return defaultBoxAt(Number(center.x), Number(center.y), item);
+        }
+        return null;
+      }
+      function clamp01(value) {
+        return Math.max(0, Math.min(1, Number(value)));
+      }
+      function normalizeBox(box) {
+        if (!box) return null;
+        let x1 = clamp01(box.bbox_x1);
+        let y1 = clamp01(box.bbox_y1);
+        let x2 = clamp01(box.bbox_x2);
+        let y2 = clamp01(box.bbox_y2);
+        if (![x1, y1, x2, y2].every(Number.isFinite)) return null;
+        if (x2 < x1) [x1, x2] = [x2, x1];
+        if (y2 < y1) [y1, y2] = [y2, y1];
+        const minSize = 0.001;
+        if (x2 - x1 < minSize) x2 = Math.min(1, x1 + minSize);
+        if (y2 - y1 < minSize) y2 = Math.min(1, y1 + minSize);
+        return { bbox_x1: x1, bbox_y1: y1, bbox_x2: x2, bbox_y2: y2 };
+      }
+      function normalizedBoxStyle(box) {
+        const normalized = normalizeBox(box);
+        if (!normalized) return "";
+        const x1 = normalized.bbox_x1;
+        const y1 = normalized.bbox_y1;
+        const x2 = normalized.bbox_x2;
+        const y2 = normalized.bbox_y2;
+        return `left:${x1 * 100}%;top:${y1 * 100}%;width:${(x2 - x1) * 100}%;height:${(y2 - y1) * 100}%`;
+      }
+      function defaultBoxAt(x, y, item) {
+        const photoWidth = Number(state.payload?.photo?.width_px || els.image.naturalWidth || 1600);
+        const photoHeight = Number(
+          state.payload?.photo?.height_px || els.image.naturalHeight || 900
+        );
+        const bodyWidth = Number(item?.pin1?.body_width_px || 180);
+        const bodyHeight = Number(item?.pin1?.body_height_px || 100);
+        const halfWidth = Math.max(0.008, Math.min(0.08, bodyWidth / photoWidth / 2));
+        const halfHeight = Math.max(0.008, Math.min(0.08, bodyHeight / photoHeight / 2));
+        return normalizeBox({
+          bbox_x1: Number(x) - halfWidth,
+          bbox_y1: Number(y) - halfHeight,
+          bbox_x2: Number(x) + halfWidth,
+          bbox_y2: Number(y) + halfHeight,
+        });
+      }
+      function formatBox(box) {
+        const normalized = normalizeBox(box);
+        if (!normalized) return "";
+        return `${normalized.bbox_x1.toFixed(6)}, ${normalized.bbox_y1.toFixed(6)} - ${normalized.bbox_x2.toFixed(6)}, ${normalized.bbox_y2.toFixed(6)}`;
+      }
+      function marker(kind, x, y, label = "") {
+        if (!Number.isFinite(Number(x)) || !Number.isFinite(Number(y))) return "";
+        return `<span class="marker ${kind}" style="${normalizedStyle(x, y)}">${label ? `<span class="marker-label">${escapeHtml(label)}</span>` : ""}</span>`;
+      }
+      function boxElement(kind, box) {
+        const style = normalizedBoxStyle(box);
+        return style ? `<span class="box ${kind}" style="${style}"></span>` : "";
+      }
+      function editBoxElement(box) {
+        const style = normalizedBoxStyle(box);
+        if (!style) return "";
+        const handles = ["nw", "n", "ne", "e", "se", "s", "sw", "w"]
+          .map((handle) => `<span class="box-handle" data-box-handle="${handle}"></span>`)
+          .join("");
+        return `<span class="edit-box" data-box-handle="move" style="${style}">${handles}</span>`;
+      }
+      function applyZoom() {
+        els.zoom.value = String(state.zoom);
+        localStorage.setItem("twgs.photoClicker.zoom", String(state.zoom));
+        const naturalWidth =
+          els.image.naturalWidth || Number(state.payload?.photo?.width_px) || 1600;
+        els.stage.style.width = `${Math.max(420, naturalWidth * state.zoom)}px`;
+      }
+      function fitPhoto() {
+        const naturalWidth =
+          els.image.naturalWidth || Number(state.payload?.photo?.width_px) || 1600;
+        const available = Math.max(420, els.scroll.clientWidth - 24);
+        state.zoom = Math.max(0.15, Math.min(3, available / naturalWidth));
+        applyZoom();
+      }
+      function updateUrl() {
+        const next = `/photo-clicker?photo_id=${encodeURIComponent(state.photoId)}&scope=${encodeURIComponent(state.scope)}&mode=${encodeURIComponent(state.mode)}`;
+        history.replaceState(null, "", next);
+      }
+      function renderPhotoLinks() {
+        const photos = Array.isArray(state.payload?.photos) ? state.payload.photos : [];
+        els.photoLinks.innerHTML = photos
+          .map((photo) => {
+            const active = Number(photo.photo_id) === Number(state.payload?.photo?.photo_id);
+            const href = `/photo-clicker?photo_id=${encodeURIComponent(photo.photo_id)}&scope=${encodeURIComponent(state.scope)}&mode=${encodeURIComponent(state.mode)}`;
+            return `<a class="photo-link ${active ? "active" : ""}" href="${href}">${escapeHtml(photo.view_name)}</a>`;
+          })
+          .join("");
+      }
+      function renderModeButtons() {
+        document.querySelectorAll("[data-mode]").forEach((button) => {
+          button.classList.toggle("active", button.dataset.mode === state.mode);
+        });
+      }
+      function renderProgress() {
+        const items = visibleItems();
+        const done =
+          state.scope === "missing"
+            ? items.filter((item) => itemIsComplete(item)).length
+            : items.filter((item) => clickForMode(item)).length;
+        const percent = items.length ? Math.round((done / items.length) * 100) : 0;
+        els.photoTitle.textContent = state.payload?.photo?.view_name || "Photo";
+        els.progressText.textContent =
+          state.scope === "missing"
+            ? `${items.length} incomplete component${items.length === 1 ? "" : "s"}`
+            : `${done} / ${items.length} ${modeLabel().toLowerCase()} clicks`;
+        els.progressBar.style.setProperty("--progress", `${percent}%`);
+      }
+      function renderQueue() {
+        const items = visibleItems();
+        if (!items.length) {
+          els.queue.innerHTML = '<div class="empty">No matching components.</div>';
+          return;
+        }
+        els.queue.innerHTML = items
+          .map((item, index) => {
+            const active = index === state.activeIndex;
+            const done =
+              state.scope === "missing" ? itemIsComplete(item) : Boolean(clickForMode(item));
+            const badgeText =
+              state.scope === "missing" ? missingLabel(item) : done ? "done" : "open";
+            const detail = [
+              item.package_name,
+              item.is_socketed ? "socketed" : "",
+              item.is_through_hole_like ? "through-hole" : "",
+              state.scope === "missing" ? missingLabel(item) : "",
+              item.center?.source_kind
+                ? `${item.center.source_kind}/${item.center.confidence}`
+                : "no center",
+            ]
+              .filter(Boolean)
+              .join(" | ");
+            return `
+          <button type="button" class="${active ? "active" : ""}" data-index="${index}">
+            <span>
+              <span class="queue-label">${escapeHtml(item.refdes)}</span>
+              <span class="queue-target">${escapeHtml(detail)}</span>
+            </span>
+            <span class="badge ${done ? "done" : ""}">${escapeHtml(badgeText)}</span>
+          </button>
+        `;
+          })
+          .join("");
+      }
+      function renderCurrent() {
+        const item = activeItem();
+        if (!item) {
+          els.currentPanel.innerHTML = '<div class="empty">No active component.</div>';
+          return;
+        }
+        const existing = existingForMode(item);
+        const click = clickForMode(item);
+        els.currentPanel.innerHTML = `
+        <h3><strong>${escapeHtml(item.refdes)}</strong> ${escapeHtml(modeLabel())}</h3>
+        <p class="meta">${escapeHtml([item.family_or_type, item.value_text, item.package_name].filter(Boolean).join(" | "))}</p>
+        <dl class="coordinate-grid">
+          <dt>Needed</dt><dd>${escapeHtml(missingLabel(item))}</dd>
+          <dt>Box</dt><dd>${escapeHtml(formatBox(existingBox(item)) || "none")}</dd>
+          <dt>Saved box</dt><dd>${escapeHtml(formatBox(clickForMode(item, "box")) || "open")}</dd>
+          <dt>Center</dt><dd>${escapeHtml(formatPoint(item.center)) || "none"} ${escapeHtml(item.center?.source_kind || "")}</dd>
+          <dt>Pin 1</dt><dd>${escapeHtml(formatPoint(item.pin1)) || "none"} ${escapeHtml(item.pin1?.anchor || "")}</dd>
+          <dt>Ref pin</dt><dd>${escapeHtml(targetLabel(item) || "none")} ${escapeHtml(formatPoint(item.target?.position))}</dd>
+          <dt>Existing</dt><dd>${escapeHtml(state.mode === "box" ? formatBox(existing) || "none" : formatPoint(existing) || "none")}</dd>
+          <dt>Saved</dt><dd>${escapeHtml(state.mode === "box" ? formatBox(click) || "open" : formatPoint(click) || "open")}</dd>
+        </dl>
+      `;
+      }
+      function renderMarkers() {
+        const item = activeItem();
+        const savedMarkers = visibleItems()
+          .map((candidate) => {
+            if (state.mode === "box")
+              return boxElement("saved-box", clickForMode(candidate, "box"));
+            const click = clickForMode(candidate);
+            return click
+              ? marker("saved", click.x, click.y, `${candidate.refdes} ${modeLabel()}`)
+              : "";
+          })
+          .join("");
+        const activeParts = [];
+        if (item) {
+          if (state.mode === "box") {
+            activeParts.push(editBoxElement(currentBox(item)));
+          } else {
+            activeParts.push(boxElement("", currentBox(item)));
+          }
+          if (item.center)
+            activeParts.push(marker("center", item.center.x, item.center.y, item.refdes));
+          if (item.pin1)
+            activeParts.push(marker("pin1", item.pin1.x, item.pin1.y, `${item.refdes}.1`));
+          if (item.target?.position) {
+            activeParts.push(
+              marker("reference", item.target.position.x, item.target.position.y, targetLabel(item))
+            );
+          }
+          const click = clickForMode(item);
+          if (click) activeParts.push(marker("active-saved", click.x, click.y, modeLabel()));
+        }
+        els.stage.querySelectorAll(".marker, .box, .edit-box").forEach((node) => node.remove());
+        els.stage.insertAdjacentHTML("beforeend", `${savedMarkers}${activeParts.join("")}`);
+      }
+      function renderAll() {
+        state.activeIndex = Math.min(state.activeIndex, Math.max(visibleItems().length - 1, 0));
+        renderPhotoLinks();
+        renderModeButtons();
+        renderProgress();
+        renderQueue();
+        renderCurrent();
+        renderMarkers();
+        updateUrl();
+      }
+      function selectIndex(index) {
+        const items = visibleItems();
+        if (!items.length) return;
+        state.activeIndex = Math.max(0, Math.min(items.length - 1, index));
+        renderQueue();
+        renderCurrent();
+        renderMarkers();
+        els.queue
+          .querySelector(`[data-index="${state.activeIndex}"]`)
+          ?.scrollIntoView({ block: "nearest" });
+      }
+      function nextOpenIndex(start = state.activeIndex + 1) {
+        const items = visibleItems();
+        return items.findIndex((item, index) => index >= start && !clickForMode(item));
+      }
+      function selectNextOpen() {
+        let index = nextOpenIndex();
+        if (index < 0) index = nextOpenIndex(0);
+        if (index >= 0) selectIndex(index);
+      }
+      function imagePointFromEvent(event) {
+        const rect = els.image.getBoundingClientRect();
+        if (!rect.width || !rect.height) return null;
+        const x = (event.clientX - rect.left) / rect.width;
+        const y = (event.clientY - rect.top) / rect.height;
+        if (x < 0 || x > 1 || y < 0 || y > 1) return null;
+        return { x, y };
+      }
+      function setWorkingBox(item, box) {
+        if (!item) return;
+        item.workingBox = normalizeBox(box);
+        renderCurrent();
+        renderMarkers();
+      }
+      function initBoxForActive(point = null) {
+        const item = activeItem();
+        if (!item) return;
+        const center = point || clickForMode(item, "center") || item.center || { x: 0.5, y: 0.5 };
+        setWorkingBox(item, defaultBoxAt(Number(center.x), Number(center.y), item));
+        setStatus(`${item.refdes} box initialized.`, "ok");
+      }
+      function updateBoxByDrag(startBox, handle, dx, dy) {
+        let { bbox_x1: x1, bbox_y1: y1, bbox_x2: x2, bbox_y2: y2 } = normalizeBox(startBox);
+        if (handle === "move") {
+          const width = x2 - x1;
+          const height = y2 - y1;
+          x1 = clamp01(x1 + dx);
+          y1 = clamp01(y1 + dy);
+          x2 = x1 + width;
+          y2 = y1 + height;
+          if (x2 > 1) {
+            x1 -= x2 - 1;
+            x2 = 1;
+          }
+          if (y2 > 1) {
+            y1 -= y2 - 1;
+            y2 = 1;
+          }
+          return normalizeBox({ bbox_x1: x1, bbox_y1: y1, bbox_x2: x2, bbox_y2: y2 });
+        }
+        if (handle.includes("w")) x1 += dx;
+        if (handle.includes("e")) x2 += dx;
+        if (handle.includes("n")) y1 += dy;
+        if (handle.includes("s")) y2 += dy;
+        const minSize = 0.0015;
+        if (x2 - x1 < minSize) {
+          if (handle.includes("w")) x1 = x2 - minSize;
+          else x2 = x1 + minSize;
+        }
+        if (y2 - y1 < minSize) {
+          if (handle.includes("n")) y1 = y2 - minSize;
+          else y2 = y1 + minSize;
+        }
+        return normalizeBox({ bbox_x1: x1, bbox_y1: y1, bbox_x2: x2, bbox_y2: y2 });
+      }
+      async function saveBoxDraft() {
+        const item = activeItem();
+        const box = normalizeBox(item?.workingBox || currentBox(item));
+        if (!item || !box) {
+          setStatus("No active box to save.", "warn");
+          return;
+        }
+        try {
+          const response = await postJson("/api/dev/photo-component-clicker/click", {
+            photo_id: state.payload.photo.photo_id,
+            refdes: item.refdes,
+            kind: "box",
+            bbox_x1: box.bbox_x1,
+            bbox_y1: box.bbox_y1,
+            bbox_x2: box.bbox_x2,
+            bbox_y2: box.bbox_y2,
+          });
+          item.clicks.box = response.click;
+          delete item.workingBox;
+          setStatus(`Saved ${item.refdes} box.`, "ok");
+          renderProgress();
+          renderQueue();
+          renderCurrent();
+          renderMarkers();
+        } catch (error) {
+          setStatus(`Box save failed: ${error.message}`, "warn");
+        }
+      }
+      function startBoxDrag(event) {
+        const handleNode = event.target.closest("[data-box-handle]");
+        const item = activeItem();
+        if (!handleNode || !item || state.mode !== "box") return;
+        const point = imagePointFromEvent(event);
+        const startBox = normalizeBox(currentBox(item));
+        if (!point || !startBox) return;
+        event.preventDefault();
+        event.stopPropagation();
+        state.suppressPhotoClick = true;
+        state.boxDrag = {
+          pointerId: event.pointerId,
+          handle: handleNode.dataset.boxHandle || "move",
+          startPoint: point,
+          startBox,
+        };
+        els.stage.setPointerCapture?.(event.pointerId);
+      }
+      function moveBoxDrag(event) {
+        if (!state.boxDrag) return;
+        const point = imagePointFromEvent(event);
+        const item = activeItem();
+        if (!point || !item) return;
+        const dx = point.x - state.boxDrag.startPoint.x;
+        const dy = point.y - state.boxDrag.startPoint.y;
+        setWorkingBox(item, updateBoxByDrag(state.boxDrag.startBox, state.boxDrag.handle, dx, dy));
+      }
+      function endBoxDrag(event) {
+        if (!state.boxDrag) return;
+        const pointerId = state.boxDrag.pointerId;
+        state.boxDrag = null;
+        els.stage.releasePointerCapture?.(pointerId);
+        saveBoxDraft();
+        window.setTimeout(() => {
+          state.suppressPhotoClick = false;
+        }, 0);
+      }
+      async function saveClick(x, y) {
+        const item = activeItem();
+        if (!item) return;
+        if (state.mode === "reference_pin" && !item.target?.pin_number) {
+          setStatus("No reference pin target for this component.", "warn");
+          return;
+        }
+        try {
+          const response = await postJson("/api/dev/photo-component-clicker/click", {
+            photo_id: state.payload.photo.photo_id,
+            refdes: item.refdes,
+            kind: state.mode,
+            reference_pin_number: state.mode === "reference_pin" ? item.target.pin_number : "",
+            x,
+            y,
+          });
+          item.clicks[state.mode] = response.click;
+          setStatus(`Saved ${item.refdes} ${modeLabel().toLowerCase()}.`, "ok");
+          renderProgress();
+          renderQueue();
+          renderCurrent();
+          renderMarkers();
+          if (shouldAutoAdvanceAfterClick(item, state.mode)) selectNextOpen();
+        } catch (error) {
+          setStatus(`Save failed: ${error.message}`, "warn");
+        }
+      }
+      function clickOnPhoto(event) {
+        if (state.suppressPhotoClick) {
+          state.suppressPhotoClick = false;
+          return;
+        }
+        const point = imagePointFromEvent(event);
+        if (!point) return;
+        if (state.mode === "box") {
+          initBoxForActive(point);
+          saveBoxDraft();
+          return;
+        }
+        const item = activeItem();
+        if (clickWouldHitComponentBody(item, point)) {
+          setStatus("Body click ignored. Click the visible pin/pad to mark this pin.", "warn");
+          return;
+        }
+        saveClick(point.x, point.y);
+      }
+      function clickedRowsForCurrentPhoto() {
+        return allItems()
+          .flatMap((item) => Object.values(item.clicks || {}))
+          .filter((click) => click && Number(click.photo_id) === Number(state.photoId));
+      }
+      function itemHasCompletePinProjectionClicks(item) {
+        return Boolean(
+          clickForMode(item, "box") &&
+          clickForMode(item, "pin1") &&
+          clickForMode(item, "reference_pin")
+        );
+      }
+      function shouldAutoAdvanceAfterClick(item, mode) {
+        return (
+          els.autoNext.checked &&
+          mode === "reference_pin" &&
+          itemHasCompletePinProjectionClicks(item)
+        );
+      }
+      async function copyJson() {
+        const payload = JSON.stringify(clickedRowsForCurrentPhoto(), null, 2);
+        await navigator.clipboard.writeText(payload);
+        setStatus("Copied JSON.", "ok");
+      }
+      function downloadJson() {
+        const blob = new Blob([`${JSON.stringify(clickedRowsForCurrentPhoto(), null, 2)}\n`], {
+          type: "application/json",
+        });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = `twgs-photo-component-clicks-${state.payload?.photo?.view_name || "photo"}.json`;
+        document.body.append(link);
+        link.click();
+        link.remove();
+        URL.revokeObjectURL(url);
+      }
+      async function load() {
+        setStatus("Loading...");
+        els.scope.value = state.scope;
+        state.payload = await getJson(
+          `/api/dev/photo-component-clicker/queue?photo_id=${encodeURIComponent(state.photoId)}`
+        );
+        state.photoId = Number(state.payload?.photo?.photo_id || state.photoId);
+        const imageUrl = photoAssetUrl(state.payload.photo);
+        els.image.src = imageUrl;
+        els.image.alt = state.payload.photo?.view_name || "board photo";
+        els.image.onload = () => {
+          if (!localStorage.getItem("twgs.photoClicker.zoom")) fitPhoto();
+          applyZoom();
+          renderMarkers();
+        };
+        const firstOpen = nextOpenIndex(0);
+        state.activeIndex = firstOpen >= 0 ? firstOpen : 0;
+        renderAll();
+        applyZoom();
+        setStatus(`Scratch file: ${state.payload.scratch_path}`);
+      }
+      els.queue.addEventListener("click", (event) => {
+        const button = event.target.closest("[data-index]");
+        if (button) selectIndex(Number(button.dataset.index));
+      });
+      document.querySelectorAll("[data-mode]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const currentRefdes = text(activeItem()?.refdes).toUpperCase();
+          state.mode = button.dataset.mode;
+          localStorage.setItem("twgs.photoClicker.mode", state.mode);
+          if (currentRefdes) {
+            const nextIndex = visibleItems().findIndex(
+              (item) => text(item.refdes).toUpperCase() === currentRefdes
+            );
+            state.activeIndex = nextIndex >= 0 ? nextIndex : 0;
+          }
+          renderAll();
+        });
+      });
+      els.scope.addEventListener("change", (event) => {
+        state.scope = event.target.value;
+        localStorage.setItem("twgs.photoClicker.scope", state.scope);
+        state.activeIndex = 0;
+        renderAll();
+      });
+      els.search.addEventListener("input", (event) => {
+        state.search = event.target.value;
+        state.activeIndex = 0;
+        renderAll();
+      });
+      els.stage.addEventListener("click", clickOnPhoto);
+      els.stage.addEventListener("pointerdown", startBoxDrag);
+      window.addEventListener("pointermove", moveBoxDrag);
+      window.addEventListener("pointerup", endBoxDrag);
+      window.addEventListener("pointercancel", endBoxDrag);
+      document
+        .getElementById("previousButton")
+        .addEventListener("click", () => selectIndex(state.activeIndex - 1));
+      document
+        .getElementById("nextButton")
+        .addEventListener("click", () => selectIndex(state.activeIndex + 1));
+      document.getElementById("nextOpenButton").addEventListener("click", selectNextOpen);
+      els.initBox.addEventListener("click", () => initBoxForActive());
+      els.saveBox.addEventListener("click", saveBoxDraft);
+      document
+        .getElementById("copyButton")
+        .addEventListener("click", () =>
+          copyJson().catch((error) => setStatus(error.message, "warn"))
+        );
+      document.getElementById("downloadButton").addEventListener("click", downloadJson);
+      document.getElementById("fitButton").addEventListener("click", fitPhoto);
+      els.zoom.value = String(state.zoom);
+      els.zoom.addEventListener("input", (event) => {
+        state.zoom = Number(event.target.value);
+        applyZoom();
+      });
+      window.addEventListener("resize", renderMarkers);
+      load().catch((error) => {
+        document.body.innerHTML = `<main class="panel"><h1>Load failed</h1><pre>${escapeHtml(error.message)}</pre></main>`;
+      });
+    </script>
+  </body>
+</html>

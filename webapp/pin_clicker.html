@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow,noarchive,noimageindex,nosnippet" />
+    <title>TWGS Photo Pin Clicker</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f7f5;
+        --panel: #ffffff;
+        --text: #1e2930;
+        --muted: #65727c;
+        --line: #d8ddd8;
+        --accent: #0f5d68;
+        --ok: #1f7a4d;
+        --warn: #a15c00;
+        --pin1: #e3483f;
+        --target: #146a9f;
+        --saved: #1f7a4d;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          14px/1.45 system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+      }
+      header {
+        display: grid;
+        gap: 10px;
+        padding: 12px 16px;
+        border-bottom: 1px solid var(--line);
+        background: var(--panel);
+        position: sticky;
+        top: 0;
+        z-index: 5;
+      }
+      h1 {
+        margin: 0;
+        color: var(--accent);
+        font-size: 18px;
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(300px, 380px) minmax(0, 1fr);
+        gap: 12px;
+        padding: 12px;
+      }
+      button,
+      select,
+      input {
+        font: inherit;
+      }
+      button {
+        min-height: 32px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--panel);
+        color: var(--text);
+        cursor: pointer;
+      }
+      button:hover,
+      button:focus-visible {
+        border-color: #9bb7a9;
+        outline: none;
+      }
+      .photo-links,
+      .toolbar,
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        align-items: center;
+      }
+      .photo-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 30px;
+        padding: 0 10px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: #fbfbfa;
+        color: var(--accent);
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .photo-link.active {
+        background: #e8f0ec;
+        border-color: #bdd2c8;
+      }
+      .panel {
+        display: grid;
+        gap: 10px;
+        align-content: start;
+        border: 1px solid var(--line);
+        background: var(--panel);
+        padding: 12px;
+        min-width: 0;
+      }
+      .panel h2,
+      .panel h3,
+      .panel p {
+        margin: 0;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .progress {
+        display: grid;
+        gap: 5px;
+      }
+      .progress-bar {
+        height: 8px;
+        border-radius: 999px;
+        background: #e7ece8;
+        overflow: hidden;
+      }
+      .progress-bar span {
+        display: block;
+        height: 100%;
+        background: var(--ok);
+        width: var(--progress, 0%);
+      }
+      .queue {
+        display: grid;
+        gap: 5px;
+        max-height: calc(100vh - 250px);
+        overflow: auto;
+      }
+      .queue button {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 6px;
+        width: 100%;
+        min-height: 40px;
+        padding: 7px 9px;
+        text-align: left;
+      }
+      .queue button.active {
+        border-color: #82a998;
+        background: #edf7f1;
+      }
+      .queue button.done {
+        border-color: #b8d6c7;
+      }
+      .queue-label {
+        font-weight: 750;
+        overflow-wrap: anywhere;
+      }
+      .queue-target {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .badge {
+        align-self: start;
+        padding: 1px 7px;
+        border-radius: 999px;
+        background: #f4f7f5;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .done .badge {
+        background: #edf8f1;
+        color: var(--ok);
+      }
+      .photo-scroll {
+        width: 100%;
+        max-height: calc(100vh - 180px);
+        overflow: auto;
+        border: 1px solid var(--line);
+        background: #262b2d;
+      }
+      .photo-stage {
+        position: relative;
+        display: inline-block;
+        min-width: 400px;
+        cursor: crosshair;
+      }
+      .photo-stage img {
+        display: block;
+        width: 100%;
+        height: auto;
+        user-select: none;
+        -webkit-user-drag: none;
+      }
+      .marker,
+      .box {
+        position: absolute;
+        pointer-events: none;
+      }
+      .marker {
+        width: 16px;
+        height: 16px;
+        border: 2px solid #fff;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.35);
+      }
+      .marker.center {
+        width: 10px;
+        height: 10px;
+        background: #dce6e1;
+        opacity: 0.75;
+      }
+      .marker.pin1 {
+        background: var(--pin1);
+      }
+      .marker.saved {
+        background: var(--saved);
+      }
+      .marker.target {
+        width: 22px;
+        height: 22px;
+        background: var(--target);
+      }
+      .box {
+        border: 2px solid rgba(20, 106, 159, 0.9);
+        background: rgba(20, 106, 159, 0.08);
+      }
+      .marker-label {
+        position: absolute;
+        left: 14px;
+        top: -9px;
+        padding: 1px 5px;
+        border-radius: 4px;
+        background: rgba(255, 255, 255, 0.9);
+        color: var(--text);
+        font-size: 11px;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+      .current {
+        display: grid;
+        gap: 8px;
+      }
+      .current strong {
+        color: var(--accent);
+      }
+      .empty {
+        padding: 12px;
+        border: 1px dashed var(--line);
+        color: var(--muted);
+        background: #fbfbfa;
+      }
+      .status {
+        min-height: 18px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .status.warn {
+        color: var(--warn);
+        font-weight: 700;
+      }
+      .status.ok {
+        color: var(--ok);
+        font-weight: 700;
+      }
+      @media (max-width: 900px) {
+        main {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .queue {
+          max-height: 260px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Photo Pin Clicker</h1>
+      <nav id="photoLinks" class="photo-links" aria-label="Photos"></nav>
+    </header>
+    <main>
+      <aside class="panel">
+        <div class="progress">
+          <h2 id="photoTitle">Photo</h2>
+          <p id="progressText" class="meta"></p>
+          <div class="progress-bar"><span id="progressBar"></span></div>
+        </div>
+        <section class="current" id="currentPanel"></section>
+        <div class="actions">
+          <button id="previousButton" type="button">Previous</button>
+          <button id="nextButton" type="button">Next</button>
+          <button id="nextMissingButton" type="button">Next Open</button>
+        </div>
+        <div class="actions">
+          <button id="copyButton" type="button">Copy JSON</button>
+          <button id="downloadButton" type="button">Download JSON</button>
+        </div>
+        <p id="status" class="status"></p>
+        <div id="queue" class="queue"></div>
+      </aside>
+      <section class="panel">
+        <div class="toolbar">
+          <label for="zoomRange">Zoom</label>
+          <input id="zoomRange" type="range" min="0.15" max="3" step="0.05" value="0.35" />
+          <button id="fitButton" type="button">Fit</button>
+        </div>
+        <div id="photoScroll" class="photo-scroll">
+          <div id="photoStage" class="photo-stage">
+            <img id="photoImage" alt="" />
+          </div>
+        </div>
+      </section>
+    </main>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const state = {
+        photoId: Number(params.get("photo_id") || 1),
+        refdes: text(params.get("refdes")).trim().toUpperCase(),
+        payload: null,
+        activeIndex: 0,
+        zoom: Number(localStorage.getItem("twgs.pinClicker.zoom") || "0.35"),
+      };
+      const els = {
+        photoLinks: document.getElementById("photoLinks"),
+        photoTitle: document.getElementById("photoTitle"),
+        progressText: document.getElementById("progressText"),
+        progressBar: document.getElementById("progressBar"),
+        currentPanel: document.getElementById("currentPanel"),
+        queue: document.getElementById("queue"),
+        status: document.getElementById("status"),
+        scroll: document.getElementById("photoScroll"),
+        stage: document.getElementById("photoStage"),
+        image: document.getElementById("photoImage"),
+        zoom: document.getElementById("zoomRange"),
+      };
+      function text(value) {
+        return String(value ?? "");
+      }
+      function escapeHtml(value) {
+        return text(value).replace(
+          /[&<>"']/g,
+          (char) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[char]
+        );
+      }
+      async function getJson(path) {
+        const response = await fetch(path, { cache: "no-store" });
+        if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
+        return response.json();
+      }
+      async function postJson(path, payload) {
+        const response = await fetch(path, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok)
+          throw new Error(data.error || `${response.status} ${response.statusText}`);
+        return data;
+      }
+      function photoAssetUrl(photo) {
+        const path = text(photo?.local_path);
+        if (path.startsWith("webapp/assets/"))
+          return `/assets/${path.slice("webapp/assets/".length)}`;
+        if (path.startsWith("assets/")) return `/${path}`;
+        return path;
+      }
+      function currentItems() {
+        return Array.isArray(state.payload?.items) ? state.payload.items : [];
+      }
+      function activeItem() {
+        return currentItems()[state.activeIndex] || null;
+      }
+      function itemDone(item) {
+        return Boolean(item?.click);
+      }
+      function targetLabel(item) {
+        return `${item.refdes}.${item.target.pin_number}`;
+      }
+      function setStatus(message, tone = "") {
+        els.status.textContent = message;
+        els.status.className = `status ${tone}`.trim();
+      }
+      function normalizedStyle(x, y) {
+        return `left:${Number(x) * 100}%;top:${Number(y) * 100}%`;
+      }
+      function boxStyle(item) {
+        const x1 = Number(item.bbox_x1);
+        const y1 = Number(item.bbox_y1);
+        const x2 = Number(item.bbox_x2);
+        const y2 = Number(item.bbox_y2);
+        if (![x1, y1, x2, y2].every(Number.isFinite)) return "";
+        return `left:${Math.min(x1, x2) * 100}%;top:${Math.min(y1, y2) * 100}%;width:${Math.abs(x2 - x1) * 100}%;height:${Math.abs(y2 - y1) * 100}%`;
+      }
+      function pointInsideBodyBox(item, x, y) {
+        const x1 = Number(item?.bbox_x1);
+        const y1 = Number(item?.bbox_y1);
+        const x2 = Number(item?.bbox_x2);
+        const y2 = Number(item?.bbox_y2);
+        if (![x1, y1, x2, y2].every(Number.isFinite)) return false;
+        return (
+          x >= Math.min(x1, x2) &&
+          x <= Math.max(x1, x2) &&
+          y >= Math.min(y1, y2) &&
+          y <= Math.max(y1, y2)
+        );
+      }
+      function applyZoom() {
+        els.zoom.value = String(state.zoom);
+        localStorage.setItem("twgs.pinClicker.zoom", String(state.zoom));
+        const naturalWidth =
+          els.image.naturalWidth || Number(state.payload?.photo?.width_px) || 1600;
+        els.stage.style.width = `${Math.max(400, naturalWidth * state.zoom)}px`;
+      }
+      function fitPhoto() {
+        const naturalWidth =
+          els.image.naturalWidth || Number(state.payload?.photo?.width_px) || 1600;
+        const available = Math.max(400, els.scroll.clientWidth - 24);
+        state.zoom = Math.max(0.15, Math.min(3, available / naturalWidth));
+        applyZoom();
+      }
+      function renderPhotoLinks() {
+        const photos = Array.isArray(state.payload?.photos) ? state.payload.photos : [];
+        els.photoLinks.innerHTML = photos
+          .map((photo) => {
+            const active = Number(photo.photo_id) === Number(state.payload?.photo?.photo_id);
+            const refdes = state.refdes ? `&refdes=${encodeURIComponent(state.refdes)}` : "";
+            return `<a class="photo-link ${active ? "active" : ""}" href="/pin-clicker?photo_id=${encodeURIComponent(photo.photo_id)}${refdes}">${escapeHtml(photo.view_name)}</a>`;
+          })
+          .join("");
+      }
+      function renderProgress() {
+        const items = currentItems();
+        const done = items.filter(itemDone).length;
+        const percent = items.length ? Math.round((done / items.length) * 100) : 0;
+        els.photoTitle.textContent = state.payload?.photo?.view_name || "Photo";
+        els.progressText.textContent = `${done} / ${items.length} reference pins clicked`;
+        els.progressBar.style.setProperty("--progress", `${percent}%`);
+      }
+      function renderQueue() {
+        const items = currentItems();
+        if (!items.length) {
+          els.queue.innerHTML = '<div class="empty">No click targets for this photo.</div>';
+          return;
+        }
+        els.queue.innerHTML = items
+          .map((item, index) => {
+            const active = index === state.activeIndex;
+            const done = itemDone(item);
+            const detail = [item.package_name, item.target.view_title, `${item.pin_count} pins`]
+              .filter(Boolean)
+              .join(" | ");
+            return `
+          <button type="button" class="${active ? "active" : ""} ${done ? "done" : ""}" data-index="${index}">
+            <span>
+              <span class="queue-label">${escapeHtml(item.refdes)} -> pin ${escapeHtml(item.target.pin_number)}</span>
+              <span class="queue-target">${escapeHtml(detail)}</span>
+            </span>
+            <span class="badge">${done ? "done" : "open"}</span>
+          </button>
+        `;
+          })
+          .join("");
+      }
+      function renderCurrent() {
+        const item = activeItem();
+        if (!item) {
+          els.currentPanel.innerHTML = '<div class="empty">No active target.</div>';
+          return;
+        }
+        const saved = item.click
+          ? `Saved at ${Number(item.click.x).toFixed(6)}, ${Number(item.click.y).toFixed(6)}`
+          : "Open";
+        els.currentPanel.innerHTML = `
+        <h3><strong>${escapeHtml(item.refdes)}</strong> target pin ${escapeHtml(item.target.pin_number)}</h3>
+        <p class="meta">${escapeHtml([item.family_or_type, item.value_text, item.package_name].filter(Boolean).join(" | "))}</p>
+        <p>Pin 1: ${Number(item.pin1.x).toFixed(6)}, ${Number(item.pin1.y).toFixed(6)}</p>
+        <p>Target: ${escapeHtml(targetLabel(item))} (${escapeHtml(item.target.view_title || item.target.view || "footprint")})</p>
+        <p class="meta">${escapeHtml(saved)}</p>
+      `;
+      }
+      function marker(kind, x, y, label = "") {
+        if (!Number.isFinite(Number(x)) || !Number.isFinite(Number(y))) return "";
+        return `<span class="marker ${kind}" style="${normalizedStyle(x, y)}">${label ? `<span class="marker-label">${escapeHtml(label)}</span>` : ""}</span>`;
+      }
+      function renderMarkers() {
+        const item = activeItem();
+        const savedMarkers = currentItems()
+          .filter((candidate) => candidate.click)
+          .map((candidate) =>
+            marker(
+              "saved",
+              candidate.click.x,
+              candidate.click.y,
+              `${candidate.refdes}.${candidate.target.pin_number}`
+            )
+          )
+          .join("");
+        if (!item) {
+          els.stage.querySelectorAll(".marker, .box").forEach((node) => node.remove());
+          els.stage.insertAdjacentHTML("beforeend", savedMarkers);
+          return;
+        }
+        const box = boxStyle(item);
+        const activeMarkers = [
+          box ? `<span class="box" style="${box}"></span>` : "",
+          marker("center", item.x, item.y, item.refdes),
+          marker("pin1", item.pin1.x, item.pin1.y, `${item.refdes}.1`),
+          item.click ? marker("target", item.click.x, item.click.y, targetLabel(item)) : "",
+        ].join("");
+        els.stage.querySelectorAll(".marker, .box").forEach((node) => node.remove());
+        els.stage.insertAdjacentHTML("beforeend", `${savedMarkers}${activeMarkers}`);
+      }
+      function selectIndex(index) {
+        const items = currentItems();
+        if (!items.length) return;
+        state.activeIndex = Math.max(0, Math.min(items.length - 1, index));
+        renderQueue();
+        renderCurrent();
+        renderMarkers();
+        els.queue
+          .querySelector(`[data-index="${state.activeIndex}"]`)
+          ?.scrollIntoView({ block: "nearest" });
+      }
+      function nextOpenIndex(start = state.activeIndex + 1) {
+        const items = currentItems();
+        return items.findIndex((item, index) => index >= start && !itemDone(item));
+      }
+      function selectNextOpen() {
+        let index = nextOpenIndex();
+        if (index < 0) index = nextOpenIndex(0);
+        if (index >= 0) selectIndex(index);
+      }
+      async function saveClick(x, y) {
+        const item = activeItem();
+        if (!item) return;
+        try {
+          const response = await postJson("/api/dev/photo-pin-clicker/click", {
+            photo_id: state.payload.photo.photo_id,
+            refdes: item.refdes,
+            target_pin_number: item.target.pin_number,
+            x,
+            y,
+          });
+          item.click = response.click;
+          renderProgress();
+          renderQueue();
+          renderCurrent();
+          renderMarkers();
+          setStatus(`Saved ${targetLabel(item)}.`, "ok");
+          selectNextOpen();
+        } catch (error) {
+          setStatus(`Save failed: ${error.message}`, "warn");
+        }
+      }
+      function clickOnPhoto(event) {
+        const rect = els.image.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const x = (event.clientX - rect.left) / rect.width;
+        const y = (event.clientY - rect.top) / rect.height;
+        if (x < 0 || x > 1 || y < 0 || y > 1) return;
+        const item = activeItem();
+        if (item && pointInsideBodyBox(item, x, y)) {
+          setStatus("Body click ignored. Click the visible pin/pad to mark this pin.", "warn");
+          return;
+        }
+        saveClick(x, y);
+      }
+      async function copyJson() {
+        const payload = JSON.stringify(
+          currentItems()
+            .map((item) => item.click)
+            .filter(Boolean),
+          null,
+          2
+        );
+        await navigator.clipboard.writeText(payload);
+        setStatus("Copied JSON.", "ok");
+      }
+      function downloadJson() {
+        const clicks = currentItems()
+          .map((item) => item.click)
+          .filter(Boolean);
+        const blob = new Blob([`${JSON.stringify(clicks, null, 2)}\n`], {
+          type: "application/json",
+        });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = `twgs-photo-pin-clicks-${state.payload?.photo?.view_name || "photo"}.json`;
+        document.body.append(link);
+        link.click();
+        link.remove();
+        URL.revokeObjectURL(url);
+      }
+      async function load() {
+        setStatus("Loading...");
+        const refdes = state.refdes ? `&refdes=${encodeURIComponent(state.refdes)}` : "";
+        state.payload = await getJson(
+          `/api/dev/photo-pin-clicker/queue?photo_id=${encodeURIComponent(state.photoId)}${refdes}`
+        );
+        state.photoId = Number(state.payload?.photo?.photo_id || state.photoId);
+        history.replaceState(
+          null,
+          "",
+          `/pin-clicker?photo_id=${encodeURIComponent(state.photoId)}${refdes}`
+        );
+        const imageUrl = photoAssetUrl(state.payload.photo);
+        els.image.src = imageUrl;
+        els.image.alt = state.payload.photo?.view_name || "board photo";
+        els.image.onload = () => {
+          if (!localStorage.getItem("twgs.pinClicker.zoom")) fitPhoto();
+          applyZoom();
+          renderMarkers();
+        };
+        renderPhotoLinks();
+        renderProgress();
+        const firstOpen = nextOpenIndex(0);
+        state.activeIndex = firstOpen >= 0 ? firstOpen : 0;
+        renderQueue();
+        renderCurrent();
+        applyZoom();
+        renderMarkers();
+        setStatus(`Scratch file: ${state.payload.scratch_path}`);
+      }
+      els.queue.addEventListener("click", (event) => {
+        const button = event.target.closest("[data-index]");
+        if (button) selectIndex(Number(button.dataset.index));
+      });
+      els.stage.addEventListener("click", clickOnPhoto);
+      document
+        .getElementById("previousButton")
+        .addEventListener("click", () => selectIndex(state.activeIndex - 1));
+      document
+        .getElementById("nextButton")
+        .addEventListener("click", () => selectIndex(state.activeIndex + 1));
+      document.getElementById("nextMissingButton").addEventListener("click", selectNextOpen);
+      document
+        .getElementById("copyButton")
+        .addEventListener("click", () =>
+          copyJson().catch((error) => setStatus(error.message, "warn"))
+        );
+      document.getElementById("downloadButton").addEventListener("click", downloadJson);
+      document.getElementById("fitButton").addEventListener("click", fitPhoto);
+      els.zoom.value = String(state.zoom);
+      els.zoom.addEventListener("input", (event) => {
+        state.zoom = Number(event.target.value);
+        applyZoom();
+      });
+      window.addEventListener("resize", renderMarkers);
+      load().catch((error) => {
+        document.body.innerHTML = `<main class="panel"><h1>Load failed</h1><pre>${escapeHtml(error.message)}</pre></main>`;
+      });
+    </script>
+  </body>
+</html>

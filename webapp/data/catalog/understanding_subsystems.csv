@@ -1,0 +1,11 @@
+subsystem_id,subsystem_key,name,summary,status,notes
+1,host_interface,Host Interface,"IIgs CPU-socket and slot interface signals entering TWGS timing, control, and staging logic.",active,First-layer subsystem vocabulary seed; component/net/pin detail remains draft evidence only.
+2,cpu_local_bus,CPU Local Bus,"Local W65C816S address, data, and bus-control domain around U15 and on-card logic.",active,First-layer subsystem vocabulary seed; component/net/pin detail remains draft evidence only.
+3,cpu_phase_control,CPU Phase Control,"Oscillator, GAL, mux, inverter, and flip-flop path that selects and shapes local CPU phase timing.",active,First-layer subsystem vocabulary seed; component/net/pin detail remains draft evidence only.
+4,reset_config_done,"Reset, Configuration, and DONE","FPGA configuration completion, reset gating, and startup release logic.",active,First-layer subsystem vocabulary seed; component/net/pin detail remains draft evidence only.
+5,cache_tag_compare,Cache Tag Compare,Tag SRAM and comparator decision path that produces the cache tag-match decision.,active,First-layer subsystem vocabulary seed; component/net/pin detail remains draft evidence only.
+6,rom_data_path,ROM Data Path,Cacheboard EPROM data path through ROM_D signals and the U59 transceiver into the local data bus.,active,First-layer subsystem vocabulary seed; component/net/pin detail remains draft evidence only.
+7,cache_ram_control,Cache RAM Control,Control of cacheboard data SRAM and tag SRAM read/write/output-enable behavior.,active,First-layer subsystem vocabulary seed; component/net/pin detail remains draft evidence only.
+8,data_bus_staging,Data Bus Staging,"Latch and transceiver staging between local D, staged DS, byte-lane BL, and ROM_D data domains.",active,First-layer subsystem vocabulary seed; component/net/pin detail remains draft evidence only.
+9,gal_control_logic,GAL Control Logic,"Eight GALs that implement major TWGS decode, clock, cache, slot, writeback, and slowdown decisions.",active,First-layer subsystem vocabulary seed; component/net/pin detail remains draft evidence only.
+10,fpga_glue_logic,FPGA Glue Logic,"XC2064 glue/configured logic around cache, bus, reset, and control interfaces.",active,First-layer subsystem vocabulary seed; component/net/pin detail remains draft evidence only.

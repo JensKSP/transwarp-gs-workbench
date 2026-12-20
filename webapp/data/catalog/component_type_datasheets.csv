@@ -1,0 +1,36 @@
+component_type_datasheet_id,component_type_id,datasheet_id,relationship,evidence_status,notes
+1,1,4,primary,imported,Seeded from component refs: ROM
+2,2,5,primary,imported,"Seeded from component refs: DATA, TAG1, TAG2"
+3,3,7,primary,imported,Seeded from component refs: U24
+4,4,8,primary,imported,Seeded from component refs: U21
+5,5,9,primary,imported,Seeded from component refs: U60
+6,6,10,primary,imported,Seeded from component refs: U25
+7,7,1,primary,imported,"Seeded from component refs: U1, U40, U48"
+8,8,11,primary,imported,Seeded from component refs: U27
+9,9,12,primary,imported,Seeded from component refs: U47
+10,10,13,primary,imported,Seeded from component refs: U4
+11,11,14,primary,imported,Seeded from component refs: U32
+12,12,15,primary,imported,"Seeded from component refs: U3, U36"
+13,13,16,primary,imported,Seeded from component refs: U2
+14,14,17,primary,imported,Seeded from component refs: U46
+15,15,18,primary,imported,Seeded from component refs: U22
+16,16,19,primary,imported,Seeded from component refs: U23
+17,17,20,primary,imported,"Seeded from component refs: U17, U55"
+18,18,21,primary,imported,Seeded from component refs: U59
+19,19,22,primary,imported,"Seeded from component refs: U5, U26"
+20,20,23,primary,imported,"Seeded from component refs: U16, U56"
+21,21,24,primary,imported,Seeded from component refs: U62
+22,22,25,primary,imported,"Seeded from component refs: U30, U33, U35, U45"
+23,23,26,primary,imported,Seeded from component refs: U18
+24,24,27,primary,imported,"Seeded from component refs: U6, U7, U9, U10, U12, U13, U19, U20, U49, U50, U51, U52, U53, U54, U57, U58"
+25,25,27,primary,imported,Seeded from component refs: U8
+26,26,28,primary,imported,Seeded from component refs: U63
+27,27,29,primary,imported,Seeded from component refs: U31
+28,28,30,primary,imported,"Seeded from component refs: U11, U14"
+29,29,31,primary,imported,Seeded from component refs: U61
+30,30,2,primary,imported,"Seeded from component refs: U28, U29, U39, U42, U44"
+31,31,3,primary,imported,"Seeded from component refs: U38, U41, U43"
+32,32,32,primary,imported,Seeded from component refs: U15
+33,33,33,primary,imported,Seeded from component refs: U37
+34,34,34,primary,imported,Seeded from component refs: U64
+35,35,6,primary,imported,Seeded from component refs: U34

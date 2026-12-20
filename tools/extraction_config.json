@@ -1,0 +1,70 @@
+{
+  "component_box_overrides": {},
+  "connector_mates": [
+    ["J6", "H3"],
+    ["J4", "H2"],
+    ["J3", "H1"]
+  ],
+  "explicit_pin_mates": [
+    {
+      "from_refdes": "U28",
+      "from_pin_number": "12",
+      "to_refdes": "U44",
+      "to_pin_number": "2",
+      "source": "static_board_jumper_pin_mate",
+      "note": "Board jumper wire shown as dotted schematic line."
+    }
+  ],
+  "static_ic_pin_net_labels": {
+    "U7": {
+      "12": "DS0",
+      "13": "DS1",
+      "14": "DS2",
+      "15": "DS3",
+      "16": "DS4",
+      "17": "DS5",
+      "18": "DS6",
+      "19": "DS7"
+    },
+    "U20": {
+      "2": "D7",
+      "3": "D6",
+      "4": "D5",
+      "5": "D4",
+      "6": "D3",
+      "7": "D2",
+      "8": "D1",
+      "9": "D0",
+      "12": "DS0",
+      "13": "DS1",
+      "14": "DS2",
+      "15": "DS3",
+      "16": "DS4",
+      "17": "DS5",
+      "18": "DS6",
+      "19": "DS7"
+    }
+  },
+  "static_equivalent_ic_pin_nets": [
+    {
+      "refdes": "U49",
+      "reference_refdes": "U7",
+      "excluded_pins": ["1", "11"]
+    },
+    {
+      "refdes": "U50",
+      "reference_refdes": "U7",
+      "excluded_pins": ["1", "11"]
+    },
+    {
+      "refdes": "U57",
+      "reference_refdes": "U20",
+      "excluded_pins": ["1", "11"]
+    },
+    {
+      "refdes": "U58",
+      "reference_refdes": "U20",
+      "excluded_pins": ["1", "11"]
+    }
+  ]
+}

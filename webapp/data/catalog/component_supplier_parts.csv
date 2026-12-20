@@ -1,0 +1,108 @@
+component_supplier_part_id,component_id,supplier_id,supplier_part_number,manufacturer_part_number,product_url,lifecycle_status,fit_status,is_preferred,notes
+2,2,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+3,3,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+4,4,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+5,5,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+6,6,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+7,7,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+8,9,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+9,10,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+10,11,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+11,12,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+12,13,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+13,14,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+14,16,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+15,18,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+16,19,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+17,21,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+18,22,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+19,23,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+20,24,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+21,25,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+22,26,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+23,27,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+24,28,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+25,29,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+26,30,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+27,33,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+28,8,1,594-S390K25SL0N63L6R,S390K25SL0N63L6R,https://www.mouser.com/ProductDetail/Vishay-BC-Components/S390K25SL0N63L6R,unknown,verified_fit,1,
+29,15,1,594-S390K25SL0N63L6R,S390K25SL0N63L6R,https://www.mouser.com/ProductDetail/Vishay-BC-Components/S390K25SL0N63L6R,unknown,verified_fit,1,
+30,17,1,594-S390K25SL0N63L6R,S390K25SL0N63L6R,https://www.mouser.com/ProductDetail/Vishay-BC-Components/S390K25SL0N63L6R,unknown,verified_fit,1,
+31,32,1,75-562R5HKMS10,562R5HKMS10,https://www.mouser.com/ProductDetail/Vishay-Cera-Mite/562R5HKMS10,unknown,verified_fit,1,
+32,20,1,75-615R150GAT10,615R150GAT10,https://www.mouser.com/ProductDetail/Vishay-Cera-Mite/615R150GAT10,unknown,verified_fit,1,
+33,31,1,75-615R150GAT10,615R150GAT10,https://www.mouser.com/ProductDetail/Vishay-Cera-Mite/615R150GAT10,unknown,verified_fit,1,
+34,34,1,75-615R150GAT10,615R150GAT10,https://www.mouser.com/ProductDetail/Vishay-Cera-Mite/615R150GAT10,unknown,verified_fit,1,
+35,35,1,667-EEU-EB1H100SH,EEU-EB1H100SH,https://www.mouser.com/ProductDetail/Panasonic/EEU-EB1H100SH,unknown,verified_fit,1,
+36,36,1,667-EEU-EB1H100SH,EEU-EB1H100SH,https://www.mouser.com/ProductDetail/Panasonic/EEU-EB1H100SH,unknown,verified_fit,1,
+37,37,1,667-EEU-EB1H100SH,EEU-EB1H100SH,https://www.mouser.com/ProductDetail/Panasonic/EEU-EB1H100SH,unknown,verified_fit,1,
+38,38,1,667-EEU-EB1H100SH,EEU-EB1H100SH,https://www.mouser.com/ProductDetail/Panasonic/EEU-EB1H100SH,unknown,verified_fit,1,
+39,39,1,604-WP56BGD,WP56BGD,https://www.mouser.com/ProductDetail/Kingbright/WP56BGD,unknown,verified_fit,1,
+40,163,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+41,164,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+42,165,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+43,166,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+44,167,1,80-C412C334Z5U-TR,C412C334Z5U-TR,https://www.mouser.com/ProductDetail/KEMET/C412C334Z5U-TR,unknown,verified_fit,1,
+45,50,1,512-2N3904BU,2N3904BU,https://www.mouser.com/ProductDetail/onsemi/2N3904BU,active,candidate,1,
+46,51,1,603-MFR-25FBF52-200R,MFR-25FBF52-200R,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-200R,active,candidate,1,
+47,52,1,603-MFR-25FBF52-100R,MFR-25FBF52-100R,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-100R,active,candidate,1,
+48,53,1,603-MFR-25FBF52-27R,MFR-25FBF52-27R,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-27R,active,candidate,1,
+49,54,1,603-MFR-25FBF52-47R,MFR-25FBF52-47R,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-47R,active,candidate,1,
+50,168,1,652-4609X-101-103LF,4609X-101-103LF,https://www.mouser.com/ProductDetail/Bourns/4609X-101-103LF,active,candidate,1,
+51,55,1,603-MFR-25FBF52-100R,MFR-25FBF52-100R,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-100R,active,candidate,1,
+52,56,1,603-MFR-25FBF52-5K1,MFR-25FBF52-5K1,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-5K1,active,candidate,1,
+53,57,1,603-MFR-25FBF52-2K4,MFR-25FBF52-2K4,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-2K4,active,candidate,1,
+54,58,1,603-MFR-25FBF52-2K4,MFR-25FBF52-2K4,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-2K4,active,candidate,1,
+55,59,1,603-MFR-25FBF52-100R,MFR-25FBF52-100R,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-100R,active,candidate,1,
+56,60,1,603-MFR-25FBF52-27R,MFR-25FBF52-27R,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-27R,active,candidate,1,
+57,61,1,603-MFR-25FBF52-100R,MFR-25FBF52-100R,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-100R,active,candidate,1,
+58,62,1,603-MFR-25FBF52-1K5,MFR-25FBF52-1K5,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-1K5,active,candidate,1,
+59,63,1,603-MFR-25FBF52-10K,MFR-25FBF52-10K,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-10K,active,candidate,1,
+60,64,1,603-MFR-25FBF52-5K1,MFR-25FBF52-5K1,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-5K1,active,candidate,1,
+61,65,1,603-MFR-25FBF52-5K1,MFR-25FBF52-5K1,https://www.mouser.com/ProductDetail/YAGEO/MFR-25FBF52-5K1,active,candidate,1,
+117,66,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+118,67,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+119,68,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+120,69,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+121,70,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+122,71,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+123,72,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+124,73,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+125,74,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+126,75,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+127,76,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+128,77,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+129,78,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+130,79,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+131,80,1,603-RC1206FR-0747RL,RC1206FR-0747RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0747RL,active,candidate,1,
+132,81,1,603-RC1206FR-0747RL,RC1206FR-0747RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0747RL,active,candidate,1,
+133,82,1,603-RC1206FR-0747RL,RC1206FR-0747RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0747RL,active,candidate,1,
+134,83,1,603-RC1206FR-0747RL,RC1206FR-0747RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0747RL,active,candidate,1,
+135,84,1,603-RC1206FR-0747RL,RC1206FR-0747RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0747RL,active,candidate,1,
+136,85,1,603-RC1206FR-0747RL,RC1206FR-0747RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0747RL,active,candidate,1,
+137,86,1,603-RC1206FR-0747RL,RC1206FR-0747RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0747RL,active,candidate,1,
+138,87,1,603-RC1206FR-0747RL,RC1206FR-0747RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0747RL,active,candidate,1,
+139,88,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+140,89,1,603-RC1206FR-0775RL,RC1206FR-0775RL,https://www.mouser.com/ProductDetail/YAGEO/RC1206FR-0775RL,active,candidate,1,
+141,48,3,TransWarp GS CPU Cable,,https://www.reactivemicro.com/product/transwarp-gs-cpu-cable/,active,candidate,0,Plugs into J5. The TransWarp GS does not use a straight-through cable.
+142,113,3,W65C816S CPU (PLCC),,https://www.reactivemicro.com/product/western-design-center-w65c816s-cpu/,active,candidate,1,14 MHz rated PLCC version for the TransWarp GS.
+143,126,3,High Speed Upgrade GAL Set,,https://www.reactivemicro.com/product/transwarp-gs-highspeed-upgrade-gal-set/,active,candidate,1,The set contains GAL 1 and GAL 2.
+144,127,3,High Speed Upgrade GAL Set,,https://www.reactivemicro.com/product/transwarp-gs-highspeed-upgrade-gal-set/,active,candidate,1,The set contains GAL 1 and GAL 2.
+145,136,3,Upgrade GAL,,https://www.reactivemicro.com/product/upgrade-gal/,active,candidate,1,Choose TWGS GAL#3E.
+146,137,3,Upgrade GAL,,https://www.reactivemicro.com/product/upgrade-gal/,active,candidate,1,Choose the custom option and send the JEDEC file for this GAL.
+147,139,3,Upgrade GAL,,https://www.reactivemicro.com/product/upgrade-gal/,active,candidate,1,Choose the custom option and send the JEDEC file for this GAL.
+148,140,3,Upgrade GAL,,https://www.reactivemicro.com/product/upgrade-gal/,active,candidate,1,Choose the custom option and send the JEDEC file for this GAL.
+149,141,3,Upgrade GAL,,https://www.reactivemicro.com/product/upgrade-gal/,active,candidate,1,Choose the custom option and send the JEDEC file for this GAL.
+150,142,3,Upgrade GAL,,https://www.reactivemicro.com/product/upgrade-gal/,active,candidate,1,Choose the custom option and send the JEDEC file for this GAL.
+151,132,3,56 MHz Oscillator,,https://www.reactivemicro.com/product/transwarp-gs-oscillator-56mhz-14mhz-twgs/,active,candidate,0,Runs the card at 14 MHz. Also needs a newer CPU and GALs 1 and 2. The square corner is pin 1. Fitting it backwards damages the card.
+152,132,3,60 MHz Oscillator,,https://www.reactivemicro.com/product/transwarp-gs-oscillator-60mhz-15mhz-twgs/,active,candidate,0,Runs the card at 15 MHz. Also needs a newer CPU and GALs 1 and 2. The square corner is pin 1. Fitting it backwards damages the card.
+153,132,3,64 MHz Oscillator,,https://www.reactivemicro.com/product/transwarp-gs-oscillator-64mhz-16mhz-twgs/,active,candidate,0,Runs the card at 16 MHz. Also needs a newer CPU and GALs 1 and 2. The square corner is pin 1. Fitting it backwards damages the card.
+154,132,3,68 MHz Oscillator,,https://www.reactivemicro.com/product/transwarp-gs-oscillator-68mhz-17mhz-twgs/,active,candidate,0,Runs the card at 17 MHz. Also needs a newer CPU and GALs 1 and 2. The square corner is pin 1. Fitting it backwards damages the card.
+155,132,3,72 MHz Oscillator,,https://www.reactivemicro.com/product/transwarp-gs-oscillator-72mhz-18mhz-twgs/,active,candidate,0,Runs the card at 18 MHz. Also needs a newer CPU and GALs 1 and 2. The square corner is pin 1. Fitting it backwards damages the card.
+156,35,3,10uF Filter Capacitors (set of 4),,https://www.reactivemicro.com/product/transwarp-gs-10uf-filter-capacitors/,active,candidate,1,One set covers C35 to C38.
+157,36,3,10uF Filter Capacitors (set of 4),,https://www.reactivemicro.com/product/transwarp-gs-10uf-filter-capacitors/,active,candidate,1,One set covers C35 to C38.
+158,37,3,10uF Filter Capacitors (set of 4),,https://www.reactivemicro.com/product/transwarp-gs-10uf-filter-capacitors/,active,candidate,1,One set covers C35 to C38.
+159,38,3,10uF Filter Capacitors (set of 4),,https://www.reactivemicro.com/product/transwarp-gs-10uf-filter-capacitors/,active,candidate,1,One set covers C35 to C38.
+160,90,3,High Speed 32k Cache Card v7.0,,https://www.reactivemicro.com/product/transwarp-gs-high-speed-32k-cache-card-v7-0/,active,candidate,0,Replaces the complete cache board. Includes v1.8s firmware.
+161,40,3,High Speed 32k Cache Card v7.0,,https://www.reactivemicro.com/product/transwarp-gs-high-speed-32k-cache-card-v7-0/,active,candidate,0,Replaces the complete cache board. Includes v1.8s firmware.
+162,91,3,High Speed 32k Cache Card v7.0,,https://www.reactivemicro.com/product/transwarp-gs-high-speed-32k-cache-card-v7-0/,active,candidate,0,Replaces the complete cache board. Includes v1.8s firmware.
+163,92,3,High Speed 32k Cache Card v7.0,,https://www.reactivemicro.com/product/transwarp-gs-high-speed-32k-cache-card-v7-0/,active,candidate,0,Replaces the complete cache board. Includes v1.8s firmware.

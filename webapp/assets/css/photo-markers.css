@@ -1,0 +1,225 @@
+.photo-marker {
+  position: absolute;
+  z-index: 1;
+  width: var(--photo-marker-width, 18px);
+  height: var(--photo-marker-height, 18px);
+  box-sizing: border-box;
+  border: 2px solid rgba(196, 55, 47, 0.86);
+  border-radius: var(--photo-marker-radius, 4px);
+  background: rgba(196, 55, 47, 0.06);
+  box-shadow:
+    0 0 0 2px rgba(255, 255, 255, 0.82),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+  pointer-events: none;
+}
+
+.photo-marker.selected {
+  z-index: 2;
+  border-color: #0f5d68;
+  background: rgba(15, 93, 104, 0.08);
+  box-shadow:
+    0 0 0 3px rgba(255, 255, 255, 0.92),
+    0 0 0 6px rgba(15, 93, 104, 0.22),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+}
+
+.photo-marker.other {
+  border-color: rgba(196, 55, 47, 0.72);
+  background: rgba(196, 55, 47, 0.035);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.72),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+
+.photo-marker::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(196, 55, 47, 0.88);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.72);
+  transform: translate(-50%, -50%);
+}
+
+.photo-marker.selected::before {
+  width: 6px;
+  height: 6px;
+  background: #0f5d68;
+}
+
+/* Keep the selected designator on the frame so the printing stays readable. */
+.photo-marker.has-label::before {
+  display: none;
+}
+
+.photo-marker-label {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  max-width: calc(100% - 6px);
+  padding: 1px 5px;
+  border-radius: 3px;
+  color: #0f5d68;
+  font-size: calc(11px * var(--enlarge, 1));
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 0 0 1px rgba(15, 93, 104, 0.35),
+    0 1px 3px rgba(30, 41, 48, 0.22);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.photo-pin1-marker {
+  position: absolute;
+  width: 0;
+  height: 0;
+  --pin1-arrow-color: #e3483f;
+  pointer-events: none;
+  color: #e3483f;
+  font-size: 13px;
+  font-weight: 850;
+  line-height: 1;
+  text-shadow:
+    0 0 2px rgba(255, 255, 255, 0.95),
+    0 0 4px rgba(255, 255, 255, 0.95);
+}
+
+.photo-pin1-marker .pin1-label {
+  position: absolute;
+  left: var(--pin1-label-x);
+  top: var(--pin1-label-y);
+  transform: translate(-50%, -50%);
+}
+
+.photo-pin1-marker .pin1-arrow-line {
+  position: absolute;
+  left: var(--pin1-arrow-start-x);
+  top: calc(var(--pin1-arrow-start-y) - 1px);
+  width: var(--pin1-arrow-length);
+  height: 2px;
+  background: var(--pin1-arrow-color);
+  transform: rotate(var(--pin1-arrow-angle));
+  transform-origin: left center;
+  box-shadow: 0 0 2px rgba(255, 255, 255, 0.95);
+}
+
+.photo-pin1-marker .pin1-arrow-head {
+  position: absolute;
+  left: var(--pin1-arrow-tip-x);
+  top: var(--pin1-arrow-tip-y);
+  width: 0;
+  height: 0;
+  border-left: 7px solid var(--pin1-arrow-color);
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  transform: translate(-50%, -50%) rotate(var(--pin1-arrow-angle));
+}
+
+.photo-pin1-marker.selected {
+  --pin1-arrow-color: #ff4a42;
+  color: #ff4a42;
+  font-size: 14px;
+}
+
+.photo-pin-marker {
+  position: absolute;
+  z-index: 3;
+  width: 0;
+  height: 0;
+  color: #1e2930;
+  font-size: 10.5px;
+  font-weight: 850;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+/*
+ * --photo-pin-marker-size is set on the photo stage by photoPinMarkerSize() in
+ * index.html: 7px at "fit to view" and proportional to the zoom from there. The
+ * 14px fallback is the fixed size these markers used to have. Ring and border
+ * widths are derived from it so the whole marker shrinks together instead of
+ * keeping a heavy outline around a small dot.
+ */
+.photo-pin-marker::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--photo-pin-marker-size, 14px);
+  height: var(--photo-pin-marker-size, 14px);
+  border: max(1px, calc(var(--photo-pin-marker-size, 14px) / 7)) solid #d28a00;
+  border-radius: 50%;
+  background: rgba(255, 215, 105, 0.58);
+  box-shadow:
+    0 0 0 max(1px, calc(var(--photo-pin-marker-size, 14px) / 7)) rgba(255, 255, 255, 0.92),
+    0 1px 5px rgba(30, 41, 48, 0.28);
+  transform: translate(-50%, -50%);
+}
+
+/* The same colour as the selected wire in the schematic. Nothing on the board has it. */
+.photo-pin-marker.net-highlight::before,
+.photo-pin-marker.is-pin-selected::before {
+  width: calc(var(--photo-pin-marker-size, 14px) + 4px);
+  height: calc(var(--photo-pin-marker-size, 14px) + 4px);
+  border-color: #d6006f;
+  background: rgba(255, 120, 190, 0.45);
+  box-shadow:
+    0 0 0 max(1px, calc(var(--photo-pin-marker-size, 14px) / 7)) rgba(255, 255, 255, 0.96),
+    0 0 0 max(3px, calc(var(--photo-pin-marker-size, 14px) / 2)) rgba(214, 0, 111, 0.25),
+    0 1px 6px rgba(30, 41, 48, 0.28);
+}
+
+.photo-pin-marker .pin-label {
+  position: absolute;
+  left: 12px;
+  top: -22px;
+  z-index: 1;
+  max-width: calc(44px * var(--enlarge, 1));
+  padding: 3px 5px;
+  font-size: calc(12px * var(--enlarge, 1));
+  border: 1px solid rgba(210, 138, 0, 0.45);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 1px 4px rgba(30, 41, 48, 0.16);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.twgs-photo-crop {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 120px;
+  overflow: hidden;
+  background: #f8faf8;
+}
+
+.twgs-photo-crop-surface {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--twgs-photo-width);
+  height: var(--twgs-photo-height);
+  transform-origin: left top;
+}
+
+.twgs-photo-crop-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: var(--twgs-photo-width);
+  height: var(--twgs-photo-height);
+  max-width: none;
+  user-select: none;
+}

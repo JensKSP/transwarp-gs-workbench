@@ -1,0 +1,2 @@
+-r webapp/requirements.txt
+resvg-py==0.5.0

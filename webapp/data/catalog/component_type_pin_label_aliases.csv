@@ -1,0 +1,15 @@
+component_type_pin_label_alias_id,component_type_pin_id,alias_label,alias_scope,source_detail,evidence_status,notes
+1,205,/1G,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+2,214,/2Y2,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+3,215,/2Y1,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+4,216,/2Y0,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+5,217,2B,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+6,218,2A,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+7,219,/2G,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+8,206,1A,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+9,207,1B,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+10,208,/1Y0,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+11,209,/1Y1,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+12,210,/1Y2,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+13,211,/1Y3,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.
+14,213,/2Y3,schematic_symbol,TWGS schematic U2 74F139D common decoder symbol names,machine_candidate,Alias kept so schematic/common 74x139 names do not appear as pinout errors against the Philips datasheet naming.

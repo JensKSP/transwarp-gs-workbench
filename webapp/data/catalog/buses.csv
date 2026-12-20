@@ -1,0 +1,6 @@
+bus_id,canonical_name,bus_type,domain,width,status,notes
+1,A,parallel,address,16,active,
+2,AS,parallel,address,16,active,
+3,BL,parallel,byte_lane,8,active,
+4,D,parallel,data,8,active,
+5,DS,parallel,data,8,active,

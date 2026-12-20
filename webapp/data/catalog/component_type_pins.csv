@@ -1,0 +1,665 @@
+component_type_pin_id,component_type_pinout_id,pin_number,function_name,direction,active_low,unit_name,pin_role,source_detail,evidence_status,notes
+1,31,1,VPP,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+2,31,2,A12,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+3,31,3,A7,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+4,31,4,A6,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+5,31,5,A5,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+6,31,6,A4,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+7,31,7,A3,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+8,31,8,A2,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+9,31,9,A1,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+10,31,10,A0,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+11,31,11,O0,bidirectional,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+12,31,12,O1,bidirectional,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+13,31,13,O2,bidirectional,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+14,31,14,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+15,31,15,O3,bidirectional,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+16,31,16,O4,bidirectional,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+17,31,17,O5,bidirectional,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+18,31,18,O6,bidirectional,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+19,31,19,O7,bidirectional,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+20,31,20,/CE,input,1,,enable,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+21,31,21,A10,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+22,31,22,/OE,input,1,,enable,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+23,31,23,A11,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+24,31,24,A9,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+25,31,25,A8,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+26,31,26,A13,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+27,31,27,A14,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+28,31,28,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:27C256,machine_candidate,
+29,32,1,NC,nc,0,,no_connect,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+30,32,2,A12,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+31,32,3,A7,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+32,32,4,A6,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+33,32,5,A5,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+34,32,6,A4,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+35,32,7,A3,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+36,32,8,A2,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+37,32,9,A1,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+38,32,10,A0,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+39,32,11,DQ0,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+40,32,12,DQ1,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+41,32,13,DQ2,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+42,32,14,VSS,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+43,32,15,DQ3,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+44,32,16,DQ4,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+45,32,17,DQ5,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+46,32,18,DQ6,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+47,32,19,DQ7,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+48,32,20,/E1,input,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+49,32,21,A10,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+50,32,22,/G,input,1,,enable,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+51,32,23,A11,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+52,32,24,A9,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+53,32,25,A8,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+54,32,26,E2,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+55,32,27,/W,input,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+56,32,28,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:HY6264AxP,machine_candidate,
+57,1,1,1A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+58,1,2,1Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+59,1,3,2A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+60,1,4,2Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+61,1,5,3A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+62,1,6,3Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+63,1,7,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+64,1,8,4Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+65,1,9,4A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+66,1,10,5Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+67,1,11,5A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+68,1,12,6Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+69,1,13,6A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+70,1,14,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+71,20,1,DIR,input,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+72,20,2,A1,bidirectional,0,,address,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+73,20,3,A2,bidirectional,0,,address,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+74,20,4,A3,bidirectional,0,,address,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+75,20,5,A4,bidirectional,0,,address,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+76,20,6,A5,bidirectional,0,,address,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+77,20,7,A6,bidirectional,0,,address,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+78,20,8,A7,bidirectional,0,,address,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+79,20,9,A8,bidirectional,0,,address,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+80,20,10,GND,ground,0,,ground,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+81,20,11,B8,bidirectional,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+82,20,12,B7,bidirectional,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+83,20,13,B6,bidirectional,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+84,20,14,B5,bidirectional,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+85,20,15,B4,bidirectional,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+86,20,16,B3,bidirectional,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+87,20,17,B2,bidirectional,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+88,20,18,B1,bidirectional,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+89,20,19,/OE,input,1,,enable,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+90,20,20,VCC,power,0,,power,datasheet:pin_functions_table; hints:kicad_symbol:74LS245,machine_candidate,
+91,2,1,/1CLR,input,1,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+92,2,2,1D,input,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+93,2,3,1CLK,input,0,,clock,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+94,2,4,/1PRE,input,1,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+95,2,5,1Q,output,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+96,2,6,/1Q,output,1,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+97,2,7,GND,ground,0,,ground,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+98,2,8,/2Q,output,1,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+99,2,9,2Q,output,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+100,2,10,/2PRE,input,1,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+101,2,11,2CLK,input,0,,clock,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+102,2,12,2D,input,0,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+103,2,13,/2CLR,input,1,,,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+104,2,14,VCC,power,0,,power,datasheet:pin_functions_table; hints:kicad_symbol:74LS74,machine_candidate,
+105,3,1,1A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+106,3,2,1B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+107,3,3,1Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+108,3,4,2A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+109,3,5,2B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+110,3,6,2Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+111,3,7,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+112,3,8,3Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+113,3,9,3A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+114,3,10,3B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+115,3,11,4Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+116,3,12,4A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+117,3,13,4B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+118,3,14,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS00,machine_candidate,
+119,4,1,1A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+120,4,2,1Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+121,4,3,2A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+122,4,4,2Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+123,4,5,3A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+124,4,6,3Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+125,4,7,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+126,4,8,4Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+127,4,9,4A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+128,4,10,5Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+129,4,11,5A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+130,4,12,6Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+131,4,13,6A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+132,4,14,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS04,machine_candidate,
+133,5,1,1A,input,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+134,5,2,1B,input,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+135,5,3,1Y,output,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+136,5,4,2A,input,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+137,5,5,2B,input,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+138,5,6,2Y,output,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+139,5,7,GND,ground,0,,ground,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+140,5,8,3Y,output,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+141,5,9,3A,input,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+142,5,10,3B,input,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+143,5,11,4Y,output,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+144,5,12,4A,input,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+145,5,13,4B,input,0,,,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+146,5,14,VCC,power,0,,power,datasheet_profile:74F08D; hints:kicad_symbol:74LS08,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F08 quad-AND pinout.
+147,6,1,1A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+148,6,2,1B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+149,6,3,2A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+150,6,4,2B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+151,6,5,2C,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+152,6,6,2Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+153,6,7,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+154,6,8,3Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+155,6,9,3A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+156,6,10,3B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+157,6,11,3C,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+158,6,12,1Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+159,6,13,1C,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+160,6,14,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS10,machine_candidate,
+161,7,1,1A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+162,7,2,1B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+163,7,3,2A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+164,7,4,2B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+165,7,5,2C,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+166,7,6,2Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+167,7,7,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+168,7,8,3Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+169,7,9,3A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+170,7,10,3B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+171,7,11,3C,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+172,7,12,1Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+173,7,13,1C,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+174,7,14,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS11,machine_candidate,
+175,8,1,1OE,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+176,8,2,1A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+177,8,3,1Y,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+178,8,4,2OE,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+179,8,5,2A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+180,8,6,2Y,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+181,8,7,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+182,8,8,3Y,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+183,8,9,3A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+184,8,10,3OE,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+185,8,11,4Y,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+186,8,12,4A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+187,8,13,4OE,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+188,8,14,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS125,machine_candidate,
+189,13,1,A,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+190,13,2,B,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+191,13,3,C,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+192,13,4,/G2A,input,1,,enable,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+193,13,5,/G2B,input,1,,enable,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+194,13,6,G1,input,0,,enable,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+195,13,7,/Y7,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+196,13,8,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+197,13,9,/Y6,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+198,13,10,/Y5,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+199,13,11,/Y4,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+200,13,12,/Y3,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+201,13,13,/Y2,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+202,13,14,/Y1,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+203,13,15,/Y0,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+204,13,16,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS138,machine_candidate,
+205,14,1,/Ea,input,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+206,14,2,A0a,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+207,14,3,A1a,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+208,14,4,/Q0a,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+209,14,5,/Q1a,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+210,14,6,/Q2a,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+211,14,7,/Q3a,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+212,14,8,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+213,14,9,/Q3b,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+214,14,10,/Q2b,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+215,14,11,/Q1b,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+216,14,12,/Q0b,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+217,14,13,A1b,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+218,14,14,A0b,input,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+219,14,15,/Eb,input,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+220,14,16,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS139,machine_candidate,
+221,15,1,/1G,input,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+222,15,2,B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+223,15,3,1C3,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+224,15,4,1C2,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+225,15,5,1C1,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+226,15,6,1C0,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+227,15,7,1Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+228,15,8,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+229,15,9,2Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+230,15,10,2C0,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+231,15,11,2C1,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+232,15,12,2C2,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+233,15,13,2C3,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+234,15,14,A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+235,15,15,/2G,input,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+236,15,16,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS153,machine_candidate,
+237,16,1,A/B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+238,16,2,1A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+239,16,3,1B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+240,16,4,1Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+241,16,5,2A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+242,16,6,2B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+243,16,7,2Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+244,16,8,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+245,16,9,3Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+246,16,10,3B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+247,16,11,3A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+248,16,12,4Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+249,16,13,4B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+250,16,14,4A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+251,16,15,/G,input,1,,enable,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+252,16,16,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS157,machine_candidate,
+253,17,1,/CLR,input,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+254,17,2,1Q,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+255,17,3,/1Q,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+256,17,4,1D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+257,17,5,2D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+258,17,6,/2Q,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+259,17,7,2Q,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+260,17,8,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+261,17,9,CLK,input,0,,clock,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+262,17,10,3Q,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+263,17,11,/3Q,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+264,17,12,3D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+265,17,13,4D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+266,17,14,/4Q,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+267,17,15,4Q,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+268,17,16,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS175,machine_candidate,
+269,21,1,/1OE,input,1,,enable,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+270,21,2,1A1,input,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+271,21,3,2Y4,output,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+272,21,4,1A2,input,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+273,21,5,2Y3,output,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+274,21,6,1A3,input,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+275,21,7,2Y2,output,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+276,21,8,1A4,input,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+277,21,9,2Y1,output,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+278,21,10,GND,ground,0,,ground,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+279,21,11,2A1,input,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+280,21,12,1Y4,output,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+281,21,13,2A2,input,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+282,21,14,1Y3,output,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+283,21,15,2A3,input,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+284,21,16,1Y2,output,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+285,21,17,2A4,input,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+286,21,18,1Y1,output,0,,,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+287,21,19,/2OE,input,1,,enable,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+288,21,20,VCC,power,0,,power,datasheet_profile:74F244DW; hints:kicad_symbol:74LS244,machine_candidate,Local TI datasheet text and KiCad symbol use incompatible visible naming; profile uses the standard SN74F244 octal buffer pinout.
+289,22,1,DIR,input,0,,,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+290,22,2,A1,bidirectional,0,,address,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+291,22,3,A2,bidirectional,0,,address,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+292,22,4,A3,bidirectional,0,,address,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+293,22,5,A4,bidirectional,0,,address,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+294,22,6,A5,bidirectional,0,,address,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+295,22,7,A6,bidirectional,0,,address,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+296,22,8,A7,bidirectional,0,,address,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+297,22,9,A8,bidirectional,0,,address,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+298,22,10,GND,ground,0,,ground,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+299,22,11,B8,bidirectional,0,,,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+300,22,12,B7,bidirectional,0,,,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+301,22,13,B6,bidirectional,0,,,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+302,22,14,B5,bidirectional,0,,,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+303,22,15,B4,bidirectional,0,,,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+304,22,16,B3,bidirectional,0,,,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+305,22,17,B2,bidirectional,0,,,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+306,22,18,B1,bidirectional,0,,,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+307,22,19,/OE,input,1,,enable,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+308,22,20,VCC,power,0,,power,datasheet_profile:74F245DW; hints:kicad_symbol:74LS245,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74F245 octal transceiver pinout.
+309,9,1,1A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+310,9,2,1B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+311,9,3,1Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+312,9,4,2A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+313,9,5,2B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+314,9,6,2Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+315,9,7,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+316,9,8,3Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+317,9,9,3A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+318,9,10,3B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+319,9,11,4Y,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+320,9,12,4A,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+321,9,13,4B,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+322,9,14,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS32,machine_candidate,
+323,23,1,/OE,input,1,,enable,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+324,23,2,P0,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+325,23,3,Q0,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+326,23,4,P1,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+327,23,5,Q1,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+328,23,6,P2,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+329,23,7,Q2,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+330,23,8,P3,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+331,23,9,Q3,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+332,23,10,GND,ground,0,,ground,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+333,23,11,P4,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+334,23,12,Q4,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+335,23,13,P5,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+336,23,14,Q5,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+337,23,15,P6,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+338,23,16,Q6,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+339,23,17,P7,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+340,23,18,Q7,input,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+341,23,19,P=Q,output,0,,,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+342,23,20,VCC,power,0,,power,datasheet_profile:74F521DW,machine_candidate,Local TI datasheet text did not parse mechanically; profile transcribes the local PDF top-view pin diagram.
+343,10,1,A0,input,0,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+344,10,2,A2,input,0,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+345,10,3,B2,input,0,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+346,10,4,A1,input,0,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+347,10,5,B1,input,0,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+348,10,6,C1,input,0,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+349,10,7,GND,ground,0,,ground,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+350,10,8,/O,output,1,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+351,10,9,B3,input,0,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+352,10,10,A3,input,0,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+353,10,11,D0,input,0,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+354,10,12,C0,input,0,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+355,10,13,B0,input,0,,,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+356,10,14,VCC,power,0,,power,datasheet_profile:74F64D,machine_candidate,Fairchild connection diagram is image-like in pdftotext; profile transcribes the local PDF page 1 pin diagram.
+357,11,1,/1CLR,input,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+358,11,2,1D,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+359,11,3,1CLK,input,0,,clock,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+360,11,4,/1PRE,input,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+361,11,5,1Q,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+362,11,6,/1Q,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+363,11,7,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+364,11,8,/2Q,output,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+365,11,9,2Q,output,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+366,11,10,/2PRE,input,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+367,11,11,2CLK,input,0,,clock,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+368,11,12,2D,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+369,11,13,/2CLR,input,1,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+370,11,14,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS74,machine_candidate,
+371,24,1,/OE,input,1,,enable,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+372,24,2,1Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+373,24,3,1D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+374,24,4,2D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+375,24,5,2Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+376,24,6,3Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+377,24,7,3D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+378,24,8,4D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+379,24,9,4Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+380,24,10,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+381,24,11,LE,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+382,24,12,5Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+383,24,13,5D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+384,24,14,6D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+385,24,15,6Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+386,24,16,7Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+387,24,17,7D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+388,24,18,8D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+389,24,19,8Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+390,24,20,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS373,machine_candidate,
+391,25,1,/OE,input,1,,enable,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+392,25,2,1D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+393,25,3,2D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+394,25,4,3D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+395,25,5,4D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+396,25,6,5D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+397,25,7,6D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+398,25,8,7D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+399,25,9,8D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+400,25,10,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+401,25,11,LE,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+402,25,12,8Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+403,25,13,7Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+404,25,14,6Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+405,25,15,5Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+406,25,16,4Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+407,25,17,3Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+408,25,18,2Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+409,25,19,1Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+410,25,20,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+411,26,1,/OE,input,1,,enable,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+412,26,2,1D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+413,26,3,2D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+414,26,4,3D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+415,26,5,4D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+416,26,6,5D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+417,26,7,6D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+418,26,8,7D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+419,26,9,8D,input,0,,data,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+420,26,10,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+421,26,11,LE,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+422,26,12,8Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+423,26,13,7Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+424,26,14,6Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+425,26,15,5Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+426,26,16,4Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+427,26,17,3Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+428,26,18,2Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+429,26,19,1Q,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+430,26,20,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS573,machine_candidate,
+431,18,1,/1A,input,1,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+432,18,2,1B,input,0,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+433,18,3,/1CLR,input,1,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+434,18,4,/1Q,output,1,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+435,18,5,/1Q,output,1,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+436,18,6,1Cext,input,0,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+437,18,7,1Rext/Cext,input,0,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+438,18,8,GND,ground,0,,ground,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+439,18,9,/2Rext/Cext,input,1,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+440,18,10,2Cext,input,0,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+441,18,11,/2Q,output,1,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+442,18,12,/2Q,output,1,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+443,18,13,/2CLR,input,1,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+444,18,14,2B,input,0,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+445,18,15,2A,input,0,,,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+446,18,16,VCC,power,0,,power,datasheet_profile:74LS123D; hints:kicad_symbol:74LS123,machine_candidate,Local TI datasheet text does not expose a complete pin diagram; profile uses the standard SN74LS123 dual monostable pinout.
+447,19,1,S,input,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+448,19,2,1A,input,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+449,19,3,1B,input,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+450,19,4,1Y,output,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+451,19,5,2A,input,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+452,19,6,2B,input,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+453,19,7,2Y,output,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+454,19,8,GND,ground,0,,ground,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+455,19,9,3Y,output,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+456,19,10,3B,input,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+457,19,11,3A,input,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+458,19,12,4Y,output,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+459,19,13,4B,input,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+460,19,14,4A,input,0,,,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+461,19,15,/G,input,1,,enable,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+462,19,16,VCC,power,0,,power,datasheet_profile:74LS157D; hints:kicad_symbol:74LS157,machine_candidate,Profile uses the standard SN74LS157 quad 2-input multiplexer pinout with schematic-compatible select naming.
+463,27,1,DIR,input,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+464,27,2,A1,bidirectional,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+465,27,3,A2,bidirectional,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+466,27,4,A3,bidirectional,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+467,27,5,A4,bidirectional,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+468,27,6,A5,bidirectional,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+469,27,7,A6,bidirectional,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+470,27,8,A7,bidirectional,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+471,27,9,A8,bidirectional,0,,address,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+472,27,10,GND,ground,0,,ground,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+473,27,11,B8,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+474,27,12,B7,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+475,27,13,B6,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+476,27,14,B5,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+477,27,15,B4,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+478,27,16,B3,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+479,27,17,B2,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+480,27,18,B1,bidirectional,0,,,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+481,27,19,/OE,input,1,,enable,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+482,27,20,VCC,power,0,,power,datasheet:top_view_pin_diagram; hints:kicad_symbol:74LS245,machine_candidate,
+483,12,1,A,input,0,,,datasheet_profile:74LS30D; hints:kicad_symbol:74LS30,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+484,12,2,B,input,0,,,datasheet_profile:74LS30D; hints:kicad_symbol:74LS30,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+485,12,3,C,input,0,,,datasheet_profile:74LS30D; hints:kicad_symbol:74LS30,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+486,12,4,D,input,0,,,datasheet_profile:74LS30D; hints:kicad_symbol:74LS30,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+487,12,5,E,input,0,,,datasheet_profile:74LS30D; hints:kicad_symbol:74LS30,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+488,12,6,F,input,0,,,datasheet_profile:74LS30D; hints:kicad_symbol:74LS30,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+489,12,7,GND,ground,0,,ground,datasheet_profile:74LS30D; hints:kicad_symbol:74LS30,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+490,12,8,Y,output,0,,,datasheet_profile:74LS30D; hints:kicad_symbol:74LS30,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+491,12,9,NC,nc,0,,no_connect,datasheet_profile:74LS30D,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+492,12,10,NC,nc,0,,no_connect,datasheet_profile:74LS30D,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+493,12,11,G,input,0,,enable,datasheet_profile:74LS30D; hints:kicad_symbol:74LS30,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+494,12,12,H,input,0,,,datasheet_profile:74LS30D; hints:kicad_symbol:74LS30,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+495,12,13,NC,nc,0,,no_connect,datasheet_profile:74LS30D,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+496,12,14,VCC,power,0,,power,datasheet_profile:74LS30D; hints:kicad_symbol:74LS30,machine_candidate,Local TI/KiCad extraction does not provide all pin labels; profile uses the standard SN74LS30 8-input NAND pinout.
+497,29,1,CLK/I,input,0,,clock_or_input,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+498,29,2,I0,input,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+499,29,3,I1,input,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+500,29,4,I2,input,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+501,29,5,I3,input,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+502,29,6,I4,input,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+503,29,7,I5,input,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+504,29,8,I6,input,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+505,29,9,I7,input,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+506,29,10,GND,ground,0,,ground,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+507,29,11,OE/I8,input,0,,output_enable_or_input,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+508,29,12,I/O0,bidirectional,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+509,29,13,I/O1,bidirectional,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+510,29,14,I/O2,bidirectional,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+511,29,15,I/O3,bidirectional,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+512,29,16,I/O4,bidirectional,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+513,29,17,I/O5,bidirectional,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+514,29,18,I/O6,bidirectional,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+515,29,19,I/O7,bidirectional,0,,,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+516,29,20,VCC,power,0,,power,datasheet_profile:GAL16V8; hints:kicad_symbol:GAL16V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+517,30,1,CLK/I,input,0,,clock_or_input,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+518,30,2,I0,input,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+519,30,3,I1,input,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+520,30,4,I2,input,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+521,30,5,I3,input,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+522,30,6,I4,input,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+523,30,7,I5,input,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+524,30,8,I6,input,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+525,30,9,I7,input,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+526,30,10,I8,input,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+527,30,11,I9,input,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+528,30,12,GND,ground,0,,ground,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+529,30,13,OE/I10,bidirectional,0,,output_enable_or_input,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+530,30,14,I/O0,bidirectional,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+531,30,15,I/O1,bidirectional,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+532,30,16,I/O2,bidirectional,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+533,30,17,I/O3,bidirectional,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+534,30,18,I/O4,bidirectional,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+535,30,19,I/O5,bidirectional,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+536,30,20,I/O6,bidirectional,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+537,30,21,I/O7,bidirectional,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+538,30,22,I/O8,bidirectional,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+539,30,23,I/O9,bidirectional,0,,,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+540,30,24,VCC,power,0,,power,datasheet_profile:GAL20V8,machine_candidate,Lattice generic DIP pinout uses repeated I and I/O/Q labels; profile adds deterministic pin indexes.
+541,35,1,ST,input,0,,standby,datasheet_profile:Hybrids HC 1100 HS oscillator,machine_candidate,QCrystal pin map covers four populated positions in the DIP-8 oscillator footprint.
+542,35,4,GND,ground,0,,ground,datasheet_profile:Hybrids HC 1100 HS oscillator,machine_candidate,QCrystal pin map covers four populated positions in the DIP-8 oscillator footprint.
+543,35,5,OUT,output,0,,clock_output,datasheet_profile:Hybrids HC 1100 HS oscillator,machine_candidate,QCrystal pin map covers four populated positions in the DIP-8 oscillator footprint.
+544,35,8,VCC,power,0,,power,datasheet_profile:Hybrids HC 1100 HS oscillator,machine_candidate,QCrystal pin map covers four populated positions in the DIP-8 oscillator footprint.
+545,33,1,VSS,ground,0,,ground,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+546,33,2,VPB,output,1,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+547,33,3,RDY,input,0,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+548,33,4,ABORTB,input,1,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+549,33,5,IRQB,input,1,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+550,33,6,MLB,output,1,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+551,33,7,NMIB,input,1,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+552,33,8,VPA,output,0,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+553,33,9,VDD,power,0,,power,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+554,33,10,A0,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+555,33,11,A1,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+556,33,12,NC,nc,0,,no_connect,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+557,33,13,A2,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+558,33,14,A3,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+559,33,15,A4,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+560,33,16,A5,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+561,33,17,A6,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+562,33,18,A7,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+563,33,19,A8,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+564,33,20,A9,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+565,33,21,A10,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+566,33,22,A11,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+567,33,23,VSS,ground,0,,ground,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+568,33,24,VSS,ground,0,,ground,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+569,33,25,A12,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+570,33,26,A13,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+571,33,27,A14,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+572,33,28,A15,output,0,,address,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+573,33,29,D7,bidirectional,0,,data,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+574,33,30,D6,bidirectional,0,,data,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+575,33,31,D5,bidirectional,0,,data,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+576,33,32,D4,bidirectional,0,,data,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+577,33,33,D3,bidirectional,0,,data,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+578,33,34,D2,bidirectional,0,,data,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+579,33,35,D1,bidirectional,0,,data,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+580,33,36,D0,bidirectional,0,,data,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+581,33,37,VDD,power,0,,power,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+582,33,38,RWB,output,0,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+583,33,39,E,output,0,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+584,33,40,BE,input,0,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+585,33,41,PHI2,input,0,,clock,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+586,33,42,MX,output,0,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+587,33,43,VDA,output,0,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+588,33,44,RESB,input,1,,,datasheet_profile:W65C816S,machine_candidate,WDC PLCC-44 pin diagram is deterministic but not reliable as a dual-inline text table.
+589,28,1,CE,input,0,,chip_enable,datasheet_profile:X2444P,machine_candidate,Xicor PDF is image-only in pdftotext; profile transcribes the local PDF pin configuration/OCR result.
+590,28,2,SK,input,0,,clock,datasheet_profile:X2444P,machine_candidate,Xicor PDF is image-only in pdftotext; profile transcribes the local PDF pin configuration/OCR result.
+591,28,3,DI,input,0,,data_in,datasheet_profile:X2444P,machine_candidate,Xicor PDF is image-only in pdftotext; profile transcribes the local PDF pin configuration/OCR result.
+592,28,4,DO,output,0,,data_out,datasheet_profile:X2444P,machine_candidate,Xicor PDF is image-only in pdftotext; profile transcribes the local PDF pin configuration/OCR result.
+593,28,5,VSS,ground,0,,ground,datasheet_profile:X2444P,machine_candidate,Xicor PDF is image-only in pdftotext; profile transcribes the local PDF pin configuration/OCR result.
+594,28,6,STORE,input,0,,,datasheet_profile:X2444P,machine_candidate,Xicor PDF is image-only in pdftotext; profile transcribes the local PDF pin configuration/OCR result.
+595,28,7,RECALL,input,0,,,datasheet_profile:X2444P,machine_candidate,Xicor PDF is image-only in pdftotext; profile transcribes the local PDF pin configuration/OCR result.
+596,28,8,VCC,power,0,,power,datasheet_profile:X2444P,machine_candidate,Xicor PDF is image-only in pdftotext; profile transcribes the local PDF pin configuration/OCR result.
+597,34,1,GND,ground,0,,ground,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+598,34,2,I/O/A13,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+599,34,3,I/O/A6,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+600,34,4,I/O/A12,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+601,34,5,I/O/A7,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+602,34,6,I/O/A11,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+603,34,7,I/O/A8,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+604,34,8,I/O/A10,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+605,34,9,I/O/A9,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+606,34,10,PWRDWN,input,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+607,34,11,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+608,34,12,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+609,34,13,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+610,34,14,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+611,34,15,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+612,34,16,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+613,34,17,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+614,34,18,VCC,power,0,,power,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+615,34,19,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+616,34,20,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+617,34,21,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+618,34,22,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+619,34,23,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+620,34,24,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+621,34,25,M1/RDATA,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+622,34,26,M0/RTRIG,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+623,34,27,M2/I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+624,34,28,HDC/I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+625,34,29,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+626,34,30,LDC/I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+627,34,31,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+628,34,32,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+629,34,33,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+630,34,34,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+631,34,35,GND,ground,0,,ground,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+632,34,36,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+633,34,37,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+634,34,38,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+635,34,39,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+636,34,40,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+637,34,41,I/O/D7,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+638,34,42,I/O/D6,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+639,34,43,XTL2/I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+640,34,44,/RESET,input,1,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+641,34,45,DONE/PROG,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+642,34,46,XTL1/I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+643,34,47,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+644,34,48,I/O/D5,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+645,34,49,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+646,34,50,I/O/D4/CS0,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+647,34,51,I/O/D3/CS1,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+648,34,52,VCC,power,0,,power,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+649,34,53,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+650,34,54,I/O/D2/CS2,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+651,34,55,I/O,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+652,34,56,I/O/D1/WRT,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+653,34,57,I/O/RCLK,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+654,34,58,I/O/D0/DIN,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+655,34,59,I/O/DOUT,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+656,34,60,CCLK,output,0,,clock,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+657,34,61,I/O/A0,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+658,34,62,I/O/A1,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+659,34,63,I/O/A2,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+660,34,64,I/O/A3,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+661,34,65,I/O/A15,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+662,34,66,I/O/A4,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+663,34,67,I/O/A14,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.
+664,34,68,I/O/A5,bidirectional,0,,,datasheet_profile:XC2064,machine_candidate,Profile transcribes the Xilinx XC2064 68-PLCC configuration pin assignment table.

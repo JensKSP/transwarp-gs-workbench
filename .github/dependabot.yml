@@ -1,0 +1,28 @@
+# Dependency updates also need new license records, or `make check` fails.
+# See "Credits and dependency updates" in docs/editing.md.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
+
+  # requirements-build.txt includes webapp/requirements.txt.
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      python:
+        patterns: ["*"]
+
+  - package-ecosystem: npm
+    directory: /webapp
+    schedule:
+      interval: monthly
+    groups:
+      npm:
+        patterns: ["*"]

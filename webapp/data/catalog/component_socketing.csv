@@ -1,0 +1,13 @@
+component_id,socket_type,socket_mounting,socket_pin_count,source_kind,confidence,source_artifact_id,notes
+90,low-profile DIP-28 IC socket,through_hole,28,human,confirmed,\N,
+113,PLCC-44 through-hole socket,through_hole,44,footprint,confirmed,\N,
+126,DIP-20 IC socket,through_hole,20,human,confirmed,\N,
+127,DIP-20 IC socket,through_hole,20,human,confirmed,\N,
+132,DIP-8 oscillator socket,through_hole,8,human,confirmed,\N,
+135,DIP-8 IC socket,through_hole,8,human,confirmed,\N,
+136,DIP-24 IC socket,through_hole,24,human,confirmed,\N,
+137,DIP-20 IC socket,through_hole,20,human,confirmed,\N,
+139,DIP-24 IC socket,through_hole,24,human,confirmed,\N,
+140,DIP-20 IC socket,through_hole,20,human,confirmed,\N,
+141,DIP-24 IC socket,through_hole,24,human,confirmed,\N,
+142,DIP-20 IC socket,through_hole,20,human,confirmed,\N,
