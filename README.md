@@ -1,12 +1,14 @@
 # TransWarp GS Workbench
 
-**Trace a signal from a chip on the board to every pin that shares it.**
-Explore the Applied Engineering TransWarp GS accelerator for the Apple IIgs in
-your browser. Five board photographs, a searchable schematic and a connection
-graph link **169 components** across **516 nets**.
+**Find and fix faults on a TransWarp GS with an AI agent at your side.**
+Connect Claude, Codex or another MCP client to the Workbench, and it helps you
+repair the Applied Engineering TransWarp GS accelerator for the Apple IIgs, down
+to the ROM code, the GAL logic and the pins to probe with a scope or logic
+analyzer. In your browser, five board photographs, a searchable schematic and a
+connection graph link **169 components** across **516 nets**.
 
-[Quick start](#quick-start) · [User manual](docs/manual.md) ·
-[Editing the board model](docs/editing.md) ·
+[Connect your AI agent](#connect-your-ai-agent) · [Quick start](#quick-start) ·
+[User manual](docs/manual.md) · [Editing the board model](docs/editing.md) ·
 [REST API and MCP](docs/manual.md#rest-api-and-mcp)
 
 ![The Photos viewer highlights the W65C816 processor U15 and pin 1 on the board photo](docs/workbench.jpg)
@@ -14,6 +16,34 @@ graph link **169 components** across **516 nets**.
 The viewer shows the original photographs. The sidebar also offers an **AI-generated
 picture** of each, which is cleaner but can show wrong labels and traces.
 [Try it with U20 pin 13](docs/manual.md#find-the-pad-on-the-board).
+
+## Connect your AI agent
+
+The Workbench has a read-only Model Context Protocol (MCP) server. To connect an
+agent to the hosted Workbench, run the command for it.
+
+Claude Code:
+
+```sh
+claude mcp add --transport http twgs-workbench https://twgs-workbench.koehler-speyer.de/mcp
+```
+
+Codex:
+
+```sh
+codex mcp add twgs-workbench --url https://twgs-workbench.koehler-speyer.de/mcp
+```
+
+For your own copy, start it with `make dev` and use `http://127.0.0.1:8080/mcp`
+instead. The **AI** tab in the Workbench shows the setup for ChatGPT and Claude Desktop.
+
+Then describe what you see, for example: *U20 pin 13 shows no signal. What drives
+it, and where can I measure it?* The agent looks up parts, pins, nets, supply rails,
+explanations of the circuits and probe points on the board photos. For the ROM and
+each GAL it gets the folder at ReActiveMicro with the ROM image, or with the GAL's
+ABLE source and JEDEC file, so it can read the ROM code and the GAL equations as
+well. The agent can be wrong: check its advice against the schematic and the board
+before you change anything.
 
 ## Quick start
 
@@ -58,7 +88,8 @@ The running server provides an OpenAPI description at
 [GET /api/v1/help](http://127.0.0.1:8080/api/v1/help) and
 [GET /api/v1/openapi](http://127.0.0.1:8080/api/v1/openapi).
 The [integration guide](docs/manual.md#rest-api-and-mcp) shows how to query
-U20.13, export the board netlist and connect a read-only MCP client.
+U20.13 and export the board netlist. To connect an agent, see
+[Connect your AI agent](#connect-your-ai-agent).
 
 ## How the Workbench is built
 
